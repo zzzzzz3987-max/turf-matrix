@@ -51,32 +51,32 @@
     "to": "2026-11-23"
   },
   "validation": {
-    "splitDate": "2026-07-25",
-    "trainingRaceCount": 2932,
-    "validationRaceCount": 1182,
-    "trainingObservationCount": 39365,
-    "validationObservationCount": 11235,
-    "evaluatedObservationCount": 11235,
+    "splitDate": "2026-07-26",
+    "trainingRaceCount": 2967,
+    "validationRaceCount": 1171,
+    "trainingObservationCount": 39782,
+    "validationObservationCount": 10818,
+    "evaluatedObservationCount": 10818,
     "coverage": 1,
-    "baselineBrier": 0.1725,
-    "adjustedBrier": 0.1733,
+    "baselineBrier": 0.1721,
+    "adjustedBrier": 0.1728,
     "positive": {
-      "sampleSize": 3716,
-      "placedCount": 852,
-      "hitRate": 0.2293,
-      "meanExpectedRate": 0.2548
+      "sampleSize": 3517,
+      "placedCount": 812,
+      "hitRate": 0.2309,
+      "meanExpectedRate": 0.2554
     },
     "negative": {
-      "sampleSize": 4043,
-      "placedCount": 926,
-      "hitRate": 0.229,
-      "meanExpectedRate": 0.1923
+      "sampleSize": 4009,
+      "placedCount": 907,
+      "hitRate": 0.2262,
+      "meanExpectedRate": 0.1943
     },
     "byLevel": {
-      "course_surface_distance_field": 8509,
+      "course_surface_distance_field": 8256,
       "course_surface_field": 340,
-      "course_surface_distance": 300,
-      "surface_distance_field": 2086,
+      "course_surface_distance": 267,
+      "surface_distance_field": 1955,
       "course_surface": 0,
       "surface_field": 0,
       "surface_distance": 0,
@@ -14089,7 +14089,7 @@
       }
     }
   },
-  "generatedAt": "2026-11-27T12:24:30.739Z",
+  "generatedAt": "2026-11-28T10:20:56.000Z",
   "sourceFile": "data/master/race-shape-history.json",
-  "sourceSha256": "0d6cdd1b966d4ebff614a4a846a52846752405b11e9f17850e0b8e747587efd0"
+  "sourceSha256": "1206a5fdf70413db7c6e1bd19af21e602a4ed4c9012c3eea3a84c81f0cebeb52"
 }

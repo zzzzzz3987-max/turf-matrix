@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "status": "frozen-pre-race-shadow",
+  "frozenAt": "2026-11-28T10:56:08.678Z",
+  "raceDate": "2026-11-29",
+  "productionConnected": false,
+  "policy": {
+    "resultLeakage": false,
+    "publicationRule": "公開の勝負レースは現行方式を維持する",
+    "shadowRule": "現行の適格候補を軸・条件・相手の総合Battle Readinessで並べ替える"
+  },
+  "source": {
+    "path": "tools/all-race-signals.json",
+    "sha256": "2680c01479121001dfb7392a39469aa4d345ce19d68e23c8ab1b0e2408d236e3",
+    "raceCount": 24,
+    "engineFingerprint": {
+      "schemaVersion": 2,
+      "id": "tmx-2a2411633233840c",
+      "sha256": "2a2411633233840cfbaa704adee50ca186f378ac52355a7713c091b1d185ee76",
+      "fileCount": 114
+    },
+    "selectionFingerprint": {
+      "schemaVersion": 2,
+      "id": "tmx-0b5cbe78c981a031",
+      "sha256": "0b5cbe78c981a0312f072295b2d678d573007c403315863c23cea01b1a2ebb08",
+      "fileCount": 10
+    }
+  },
+  "shadowRuleVersion": "battle-readiness-v1",
+  "predictionSha256": "5da1f1c8d42706acbf54a6e7dd734ec53f04f420bab4cc354b1089566a7faf30",
+  "baseline": null,
+  "shadow": null,
+  "candidates": []
+}

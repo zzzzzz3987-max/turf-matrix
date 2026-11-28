@@ -1,6 +1,7 @@
 import React,{useEffect,useState,useRef} from 'react';
 import {RotateCcw,ChevronRight,ChevronLeft,ChevronDown,Check,X,ArrowLeft} from 'lucide-react';
 import {buildReaderCopy} from '../lib/reader-copy.js';
+import {selectDailyHighlights} from '../lib/daily-highlights.js';
 const frameColors=['white','black','red','blue','yellow','green','orange','pink'];
 function Badge({horse,race}){const size=race.fieldSize,base=Math.floor(size/8),extra=size%8;let end=0,frame=0;for(let f=0;f<8;f++){end+=base+(f>=8-extra?1:0);if(horse.number<=end){frame=f;break}}if(size<=8)frame=Math.max(0,Math.min(7,horse.number-1));return <span className={'badge '+frameColors[frame]}>{horse.number}</span>}
 function AnimatedScore({value,run}){const [score,setScore]=useState(value);useEffect(()=>{const mq=matchMedia('(prefers-reduced-motion: reduce)');if(mq.matches){setScore(value);return}let id;const start=performance.now();setScore(0);const tick=now=>{const p=Math.min(1,(now-start)/700);setScore(Math.round(value*(1-Math.pow(1-p,3))));if(p<1)id=requestAnimationFrame(tick)};id=requestAnimationFrame(tick);return()=>cancelAnimationFrame(id)},[value,run]);return <span aria-label={`指数 ${value}`} className="score">{score}</span>}
@@ -19,8 +20,7 @@ export function ReaderHome({meta,races,signals,onOpenRace,children}) {
  const [tab,setTab]=useState('special'),[track,setTrack]=useState('全場');
  const featured=races.find(r=>r.id===meta?.featuredRaceId)||races.find(r=>r.featuredRace)||races[0];
  const horse=featured?.horses?.[0];
- const ranking=races.flatMap(r=>r.horses.filter(h=>Number.isFinite(h.tmIndex)).map(h=>({race:r,horse:h})))
-  .sort((a,b)=>b.horse.tmIndex-a.horse.tmIndex||Number(b.race.number===11)-Number(a.race.number===11)||a.horse.number-b.horse.number||a.horse.name.localeCompare(b.horse.name,'ja')).slice(0,5);
+ const ranking=selectDailyHighlights(races);
  const combined=[...(signals?.races??[])];
  for(const r of races){const index=combined.findIndex(x=>x.id===r.id);const value={...r,indexTop:r.horses[0],detailAvailable:true};if(index>=0)combined[index]=value;else combined.push(value)}
  const tracks=['全場',...new Set(combined.map(r=>r.track))];
@@ -83,6 +83,7 @@ export function HorseAnalysis({race,initialHorseId,renderExtra}){
  </dialog>
  <div className="analysis-horse"><Badge horse={horse} race={race}/><h3>{horse.name}</h3><strong>{horse.tmIndex??'—'}<small>TM INDEX</small></strong></div>
  <p className="horse-meta">{[horse.sexAge,horse.jockey,Number.isFinite(horse.odds)?`単勝 ${oddsText(horse.odds)}`:null].filter(Boolean).join(' ／ ')}</p>
+ {horse.analysis?.dataQuality?.comparison?.status==='limited'&&<section className="analysis-copy caution" aria-label="海外実績の比較条件"><h3>海外実績の比較に注意</h3><p>分析材料の信頼度：{horse.analysis.confidence==='low'?'低':'中'}（参考評価）</p>{horse.analysis.dataQuality.comparison.reasons.map(reason=><p key={reason}>{reason}</p>)}</section>}
  {horse.brief.headline&&<section className="analysis-copy"><h3>評価した点</h3><p className="reason-headline">{horse.brief.headline}</p>{horse.brief.evidence.some(t=>t!==horse.brief.headline)&&<><h4>実績・根拠</h4>{horse.brief.evidence.filter(t=>t!==horse.brief.headline).map(t=><p key={t}>{t}</p>)}</>}</section>}
  {horse.brief.caution&&<section className="analysis-copy caution"><h3>注意点</h3><p>{horse.brief.caution}</p></section>}
  {horse.factors.length>0&&<section className="factor-section"><h3>項目別評価</h3>{horse.factors.map(f=><details key={`${horse.number}-${f.key}`} className="factor-detail"><summary><span>{factorLabels[f.key]}</span><meter min="0" max="100" value={f.score} aria-label={`${factorLabels[f.key]}の評価`}/><strong>{Math.round(f.score)}</strong><ChevronRight size={16}/></summary><p>{f.explanation}</p></details>)}</section>}

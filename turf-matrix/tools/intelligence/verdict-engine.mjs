@@ -1,4 +1,5 @@
 const confidenceFor = (horse, trainingAnalysis, dataQuality) => {
+  if (dataQuality?.comparison?.confidenceCap === "mid") return horse.pastRuns?.length ? "mid" : "low";
   if (dataQuality?.status === "high") return "high";
   if (!horse.pastRuns?.length) return "low";
   if (horse.pastRuns.length >= 8 && horse.pedigree && trainingAnalysis.count && horse.odds?.status === "active") return "high";

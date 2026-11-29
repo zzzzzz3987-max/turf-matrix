@@ -1,0 +1,3127 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "form-normalized-weights-v1",
+  "modelSha256": "be2dd7ded49ed3f151ee5c7c4909b41c59c6ba2b70d69da6fa570fb1d0a36def",
+  "inputSha256": "95c372e430ef99ef53d235434c00668a35cd600ba519e514760c4694ecaea9a4",
+  "frozenAt": "2026-11-29T11:11:26.594Z",
+  "status": "frozen-pre-race",
+  "productionConnected": false,
+  "raceDate": "2026-11-30",
+  "policy": {
+    "changedFactor": "form",
+    "weightsChanged": false,
+    "courseChanged": false,
+    "recencyWeightsChanged": false,
+    "normalizedAverage": true,
+    "resultsRead": false
+  },
+  "predictions": [
+    {
+      "raceId": "2026-11-30-tokyo-09R",
+      "date": "2026-11-30",
+      "time": "14:15",
+      "track": "東京",
+      "number": 9,
+      "name": "ベゴニア賞",
+      "currentLeader": 12,
+      "shadowLeader": 12,
+      "leaderChanged": false,
+      "horses": [
+        {
+          "number": 1,
+          "name": "メモリーブック",
+          "currentForm": 67,
+          "shadowForm": 69,
+          "formDelta": 2,
+          "currentTm": 71,
+          "shadowTm": 71,
+          "tmDelta": 0,
+          "currentRaw": 74,
+          "shadowRaw": 74,
+          "unchangedScores": {
+            "ability": 65,
+            "training": 66,
+            "distance": 65,
+            "course": 65,
+            "blood": 61.13382150696599,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-17",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 52.422,
+                  "weightedScore": 52.422
+                },
+                {
+                  "date": "2026-09-27",
+                  "course": "阪神",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.72,
+                  "weightedScore": 80.7024
+                }
+              ],
+              "count": 2,
+              "totalWeight": 1.92,
+              "legacyAverage": 66.56219999999999,
+              "normalizedAverage": 69.335625
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 2,
+          "name": "ベルウッドディープ",
+          "currentForm": 79,
+          "shadowForm": 82,
+          "formDelta": 3,
+          "currentTm": 76,
+          "shadowTm": 76,
+          "tmDelta": 0,
+          "currentRaw": 80,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 72,
+            "distance": 71,
+            "training": 68,
+            "course": 71,
+            "blood": 66.09213721910695,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-10",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 76.03127272727272,
+                  "weightedScore": 76.03127272727272
+                },
+                {
+                  "date": "2026-06-14",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 88.77,
+                  "weightedScore": 81.6684
+                }
+              ],
+              "count": 2,
+              "totalWeight": 1.92,
+              "legacyAverage": 78.84983636363637,
+              "normalizedAverage": 82.13524621212122
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 3,
+          "name": "イッソス",
+          "currentForm": 88,
+          "shadowForm": 88,
+          "formDelta": 0,
+          "currentTm": 72,
+          "shadowTm": 72,
+          "tmDelta": 0,
+          "currentRaw": 81,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 72,
+            "distance": 69,
+            "training": 70,
+            "course": 65,
+            "blood": 61.861821680230165,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-09-05",
+                  "course": "阪神",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 88.32,
+                  "weightedScore": 88.32
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 88.32,
+              "normalizedAverage": 88.32
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 4,
+          "name": "ハンサム",
+          "currentForm": 66,
+          "shadowForm": 72,
+          "formDelta": 6,
+          "currentTm": 74,
+          "shadowTm": 75,
+          "tmDelta": 1,
+          "currentRaw": 74,
+          "shadowRaw": 75,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 69,
+            "training": 67,
+            "course": 55,
+            "blood": 66.08135189019866,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-10",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 50.50618181818182,
+                  "weightedScore": 50.50618181818182
+                },
+                {
+                  "date": "2026-09-26",
+                  "course": "中山",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.82,
+                  "weightedScore": 79.8744
+                },
+                {
+                  "date": "2026-09-06",
+                  "course": "中山",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.158,
+                  "weightedScore": 67.33272
+                }
+              ],
+              "count": 3,
+              "totalWeight": 2.76,
+              "legacyAverage": 65.90443393939394,
+              "normalizedAverage": 71.63525428194994
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 5,
+          "name": "イデアブチャラティ",
+          "currentForm": 90,
+          "shadowForm": 90,
+          "formDelta": 0,
+          "currentTm": 74,
+          "shadowTm": 74,
+          "tmDelta": 0,
+          "currentRaw": 83,
+          "shadowRaw": 83,
+          "unchangedScores": {
+            "ability": 74,
+            "distance": 70,
+            "training": 67,
+            "course": 73,
+            "blood": 67.7536447609346,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-01",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 89.52,
+                  "weightedScore": 89.52
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 89.52,
+              "normalizedAverage": 89.52
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 6,
+          "name": "アメリカンソウル",
+          "currentForm": 74,
+          "shadowForm": 77,
+          "formDelta": 3,
+          "currentTm": 72,
+          "shadowTm": 73,
+          "tmDelta": 1,
+          "currentRaw": 75,
+          "shadowRaw": 76,
+          "unchangedScores": {
+            "ability": 66,
+            "training": 69,
+            "course": 65,
+            "distance": 58,
+            "blood": 65.0322,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-08",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.7,
+                  "weightedScore": 70.7
+                },
+                {
+                  "date": "2026-10-12",
+                  "course": "京都",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.87,
+                  "weightedScore": 78.08040000000001
+                }
+              ],
+              "count": 2,
+              "totalWeight": 1.92,
+              "legacyAverage": 74.39020000000001,
+              "normalizedAverage": 77.48979166666668
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 7,
+          "name": "モーモーゼロ",
+          "currentForm": 53,
+          "shadowForm": 63,
+          "formDelta": 10,
+          "currentTm": 68,
+          "shadowTm": 70,
+          "tmDelta": 2,
+          "currentRaw": 68,
+          "shadowRaw": 70,
+          "unchangedScores": {
+            "ability": 59,
+            "training": 62,
+            "distance": 61,
+            "course": 65,
+            "blood": 63.45489666864851,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-15",
+                  "course": "福島",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 52.11,
+                  "weightedScore": 52.11
+                },
+                {
+                  "date": "2026-10-18",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 76.96569230769232,
+                  "weightedScore": 70.80843692307694
+                },
+                {
+                  "date": "2026-09-26",
+                  "course": "中山",
+                  "weight": 0.84,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 63.342,
+                  "weightedScore": 53.20728
+                },
+                {
+                  "date": "2026-09-12",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 58.668,
+                  "weightedScore": 44.58768
+                },
+                {
+                  "date": "2026-07-11",
+                  "course": "福島",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 62.826,
+                  "weightedScore": 42.72168
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 52.68701538461539,
+              "normalizedAverage": 62.722637362637386
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 8,
+          "name": "ブレイクソロ",
+          "currentForm": 89,
+          "shadowForm": 89,
+          "formDelta": 0,
+          "currentTm": 74,
+          "shadowTm": 74,
+          "tmDelta": 0,
+          "currentRaw": 83,
+          "shadowRaw": 83,
+          "unchangedScores": {
+            "ability": 73,
+            "distance": 70,
+            "training": 67,
+            "course": 73,
+            "blood": 68.7536447609346,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-10",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 89.07,
+                  "weightedScore": 89.07
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 89.07,
+              "normalizedAverage": 89.07
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 9,
+          "name": "エクラドリオン",
+          "currentForm": 87,
+          "shadowForm": 87,
+          "formDelta": 0,
+          "currentTm": 72,
+          "shadowTm": 72,
+          "tmDelta": 0,
+          "currentRaw": 81,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 71,
+            "distance": 69,
+            "training": 68,
+            "course": 65,
+            "blood": 65.65270840949879,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-08-29",
+                  "course": "新潟",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.27,
+                  "weightedScore": 87.27
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 87.27,
+              "normalizedAverage": 87.27
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 10,
+          "name": "ステラトップガン",
+          "currentForm": 70,
+          "shadowForm": 76,
+          "formDelta": 6,
+          "currentTm": 75,
+          "shadowTm": 76,
+          "tmDelta": 1,
+          "currentRaw": 76,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 72,
+            "training": 70,
+            "course": 65,
+            "blood": 62.679953113234326,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-08-22",
+                  "course": "札幌",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.042,
+                  "weightedScore": 66.042
+                },
+                {
+                  "date": "2026-07-19",
+                  "course": "函館",
+                  "weight": 0.92,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 83.82,
+                  "weightedScore": 77.1144
+                },
+                {
+                  "date": "2026-06-27",
+                  "course": "函館",
+                  "weight": 0.84,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 79.266,
+                  "weightedScore": 66.58344
+                }
+              ],
+              "count": 3,
+              "totalWeight": 2.76,
+              "legacyAverage": 69.91328,
+              "normalizedAverage": 75.99269565217392
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 11,
+          "name": "アイムオンアロール",
+          "currentForm": 88,
+          "shadowForm": 88,
+          "formDelta": 0,
+          "currentTm": 73,
+          "shadowTm": 73,
+          "tmDelta": 0,
+          "currentRaw": 82,
+          "shadowRaw": 82,
+          "unchangedScores": {
+            "ability": 74,
+            "distance": 70,
+            "training": 67,
+            "course": 65,
+            "blood": 67.5594447609346,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-09-06",
+                  "course": "中山",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.72,
+                  "weightedScore": 87.72
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 87.72,
+              "normalizedAverage": 87.72
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 12,
+          "name": "トルタパスカリーナ",
+          "currentForm": 83,
+          "shadowForm": 86,
+          "formDelta": 3,
+          "currentTm": 77,
+          "shadowTm": 78,
+          "tmDelta": 1,
+          "currentRaw": 81,
+          "shadowRaw": 82,
+          "unchangedScores": {
+            "ability": 74,
+            "distance": 74,
+            "training": 66,
+            "course": 65,
+            "blood": 65.0312854720773,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-09-19",
+                  "course": "中山",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.87,
+                  "weightedScore": 87.87
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.27,
+                  "weightedScore": 77.5284
+                }
+              ],
+              "count": 2,
+              "totalWeight": 1.92,
+              "legacyAverage": 82.6992,
+              "normalizedAverage": 86.14500000000001
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 13,
+          "name": "ヴァンクライ",
+          "currentForm": 73,
+          "shadowForm": 76,
+          "formDelta": 3,
+          "currentTm": 73,
+          "shadowTm": 73,
+          "tmDelta": 0,
+          "currentRaw": 77,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 70,
+            "distance": 67,
+            "training": 66,
+            "course": 65,
+            "blood": 60.991570609905644,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-25",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 65.11733333333333,
+                  "weightedScore": 65.11733333333333
+                },
+                {
+                  "date": "2026-08-30",
+                  "course": "札幌",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.72,
+                  "weightedScore": 80.7024
+                }
+              ],
+              "count": 2,
+              "totalWeight": 1.92,
+              "legacyAverage": 72.90986666666666,
+              "normalizedAverage": 75.94777777777777
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "raceId": "2026-11-30-tokyo-10R",
+      "date": "2026-11-30",
+      "time": "14:50",
+      "track": "東京",
+      "number": 10,
+      "name": "河口湖特別",
+      "currentLeader": 14,
+      "shadowLeader": 14,
+      "leaderChanged": false,
+      "horses": [
+        {
+          "number": 1,
+          "name": "ショウナンパトス",
+          "currentForm": 60,
+          "shadowForm": 72,
+          "formDelta": 12,
+          "currentTm": 73,
+          "shadowTm": 76,
+          "tmDelta": 3,
+          "currentRaw": 73,
+          "shadowRaw": 76,
+          "unchangedScores": {
+            "ability": 63,
+            "distance": 72,
+            "training": 70,
+            "course": 63,
+            "blood": 67.3820086014411,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-06-27",
+                  "course": "福島",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.27,
+                  "weightedScore": 84.27
+                },
+                {
+                  "date": "2026-04-19",
+                  "course": "中山",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 56.769999999999996,
+                  "weightedScore": 52.2284
+                },
+                {
+                  "date": "2026-02-15",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 64.22215384615384,
+                  "weightedScore": 53.946609230769226
+                },
+                {
+                  "date": "2026-01-24",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.29969230769231,
+                  "weightedScore": 53.42776615384616
+                },
+                {
+                  "date": "2025-12-06",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.82,
+                  "weightedScore": 56.99759999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 60.174075076923074,
+              "normalizedAverage": 71.63580366300367
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 2,
+          "name": "サマーマッドネス",
+          "currentForm": 62,
+          "shadowForm": 73,
+          "formDelta": 11,
+          "currentTm": 75,
+          "shadowTm": 78,
+          "tmDelta": 3,
+          "currentRaw": 75,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 76,
+            "training": 69,
+            "course": 68,
+            "blood": 62.01811049794825,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-01",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 82.158,
+                  "weightedScore": 82.158
+                },
+                {
+                  "date": "2026-10-11",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.07,
+                  "weightedScore": 79.1844
+                },
+                {
+                  "date": "2026-04-25",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 72.66300000000001,
+                  "weightedScore": 61.03692000000001
+                },
+                {
+                  "date": "2026-02-22",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 36.312,
+                  "weightedScore": 27.597119999999997
+                },
+                {
+                  "date": "2026-02-03",
+                  "course": null,
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 57.60959999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 61.517208,
+              "normalizedAverage": 73.23477142857143
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 3,
+          "name": "テイクオンミー",
+          "currentForm": 63,
+          "shadowForm": 75,
+          "formDelta": 12,
+          "currentTm": 76,
+          "shadowTm": 79,
+          "tmDelta": 3,
+          "currentRaw": 75,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 75,
+            "training": 69,
+            "course": 68,
+            "blood": 65.71902594270453,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-15",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.37,
+                  "weightedScore": 86.37
+                },
+                {
+                  "date": "2026-08-09",
+                  "course": "札幌",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.01599999999999,
+                  "weightedScore": 70.85472
+                },
+                {
+                  "date": "2026-07-11",
+                  "course": "函館",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 81.112,
+                  "weightedScore": 68.13408
+                },
+                {
+                  "date": "2026-06-21",
+                  "course": "函館",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 57.442,
+                  "weightedScore": 43.65592
+                },
+                {
+                  "date": "2026-05-23",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 65.118,
+                  "weightedScore": 44.28023999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 62.65899199999999,
+              "normalizedAverage": 74.59403809523809
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 4,
+          "name": "フィーチャリング",
+          "currentForm": 46,
+          "shadowForm": 55,
+          "formDelta": 9,
+          "currentTm": 68,
+          "shadowTm": 70,
+          "tmDelta": 2,
+          "currentRaw": 68,
+          "shadowRaw": 70,
+          "unchangedScores": {
+            "ability": 58,
+            "training": 67,
+            "distance": 66,
+            "course": 69,
+            "blood": 65.76540433836125,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-17",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 60.726,
+                  "weightedScore": 60.726
+                },
+                {
+                  "date": "2026-09-20",
+                  "course": "中山",
+                  "weight": 0.92,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 38.856,
+                  "weightedScore": 35.74752
+                },
+                {
+                  "date": "2026-08-09",
+                  "course": "新潟",
+                  "weight": 0.84,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 51.618,
+                  "weightedScore": 43.35912
+                },
+                {
+                  "date": "2026-07-26",
+                  "course": "新潟",
+                  "weight": 0.76,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 69.99545454545455,
+                  "weightedScore": 53.19654545454546
+                },
+                {
+                  "date": "2026-06-07",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 54.735,
+                  "weightedScore": 37.2198
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 46.04979709090909,
+              "normalizedAverage": 54.82118701298702
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 5,
+          "name": "パイシャオピン",
+          "currentForm": 59,
+          "shadowForm": 70,
+          "formDelta": 11,
+          "currentTm": 76,
+          "shadowTm": 78,
+          "tmDelta": 2,
+          "currentRaw": 76,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 77,
+            "course": 77,
+            "training": 64,
+            "blood": 69.79200566321941,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-25",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.68581818181818,
+                  "weightedScore": 80.68581818181818
+                },
+                {
+                  "date": "2026-10-04",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.916,
+                  "weightedScore": 74.44272
+                },
+                {
+                  "date": "2026-07-26",
+                  "course": "新潟",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 40.032,
+                  "weightedScore": 33.62687999999999
+                },
+                {
+                  "date": "2026-06-07",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 71.025,
+                  "weightedScore": 53.979000000000006
+                },
+                {
+                  "date": "2026-05-23",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 78.129,
+                  "weightedScore": 53.12772
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 59.172427636363636,
+              "normalizedAverage": 70.44336623376624
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 6,
+          "name": "セントラルヴァレー",
+          "currentForm": 54,
+          "shadowForm": 65,
+          "formDelta": 11,
+          "currentTm": 70,
+          "shadowTm": 72,
+          "tmDelta": 2,
+          "currentRaw": 70,
+          "shadowRaw": 72,
+          "unchangedScores": {
+            "ability": 60,
+            "distance": 68,
+            "training": 64,
+            "course": 66,
+            "blood": 65,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-15",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 71.934,
+                  "weightedScore": 71.934
+                },
+                {
+                  "date": "2026-10-24",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 47.01054545454546,
+                  "weightedScore": 43.249701818181826
+                },
+                {
+                  "date": "2026-06-07",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 46.923,
+                  "weightedScore": 39.41532
+                },
+                {
+                  "date": "2026-02-22",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.241,
+                  "weightedScore": 63.26316
+                },
+                {
+                  "date": "2026-02-10",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 80.337,
+                  "weightedScore": 54.62916
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 54.49826836363636,
+              "normalizedAverage": 64.87889090909091
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 7,
+          "name": "テイエムキハク",
+          "currentForm": 68,
+          "shadowForm": 74,
+          "formDelta": 6,
+          "currentTm": 75,
+          "shadowTm": 76,
+          "tmDelta": 1,
+          "currentRaw": 75,
+          "shadowRaw": 76,
+          "unchangedScores": {
+            "ability": 63,
+            "training": 71,
+            "distance": 70,
+            "course": 66,
+            "blood": 63.46900638940292,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-05-09",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 54.181999999999995,
+                  "weightedScore": 54.181999999999995
+                },
+                {
+                  "date": "2025-10-13",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.67,
+                  "weightedScore": 79.7364
+                },
+                {
+                  "date": "2025-07-26",
+                  "course": "札幌",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.12,
+                  "weightedScore": 70.6608
+                }
+              ],
+              "count": 3,
+              "totalWeight": 2.76,
+              "legacyAverage": 68.19306666666667,
+              "normalizedAverage": 74.12289855072464
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 8,
+          "name": "エルフェニックス",
+          "currentForm": 70,
+          "shadowForm": 81,
+          "formDelta": 11,
+          "currentTm": 77,
+          "shadowTm": 80,
+          "tmDelta": 3,
+          "currentRaw": 76,
+          "shadowRaw": 79,
+          "unchangedScores": {
+            "ability": 64,
+            "distance": 75,
+            "course": 65,
+            "blood": 67.90287574354149,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-21",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.118,
+                  "weightedScore": 66.118
+                },
+                {
+                  "date": "2026-09-27",
+                  "course": "阪神",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.17,
+                  "weightedScore": 78.35640000000001
+                },
+                {
+                  "date": "2026-08-28",
+                  "course": null,
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 71.1648
+                },
+                {
+                  "date": "2026-07-31",
+                  "course": null,
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 64.38719999999999
+                },
+                {
+                  "date": "2026-07-08",
+                  "course": null,
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 57.60959999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 67.52720000000001,
+              "normalizedAverage": 80.38952380952382
+            },
+            "local": {
+              "runs": [
+                {
+                  "date": "2026-03-10",
+                  "course": null,
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 84.72
+                }
+              ],
+              "count": 1,
+              "totalWeight": 1,
+              "legacyAverage": 84.72,
+              "normalizedAverage": 84.72
+            }
+          }
+        },
+        {
+          "number": 9,
+          "name": "ブルックリンダンス",
+          "currentForm": 45,
+          "shadowForm": 53,
+          "formDelta": 8,
+          "currentTm": 67,
+          "shadowTm": 68,
+          "tmDelta": 1,
+          "currentRaw": 67,
+          "shadowRaw": 68,
+          "unchangedScores": {
+            "ability": 58,
+            "distance": 68,
+            "course": 65,
+            "training": 56,
+            "blood": 67.3820086014411,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-08-22",
+                  "course": "中京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 28.854,
+                  "weightedScore": 28.854
+                },
+                {
+                  "date": "2026-08-09",
+                  "course": "中京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 74.46763636363636,
+                  "weightedScore": 68.51022545454545
+                },
+                {
+                  "date": "2026-07-12",
+                  "course": "小倉",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 53.24400000000001,
+                  "weightedScore": 44.72496
+                },
+                {
+                  "date": "2026-05-31",
+                  "course": "京都",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 69.792,
+                  "weightedScore": 53.041920000000005
+                },
+                {
+                  "date": "2026-03-21",
+                  "course": "阪神",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 42.648,
+                  "weightedScore": 29.00064
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 44.82634909090909,
+              "normalizedAverage": 53.36470129870131
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 10,
+          "name": "ファンタイムギフト",
+          "currentForm": 55,
+          "shadowForm": 66,
+          "formDelta": 11,
+          "currentTm": 72,
+          "shadowTm": 74,
+          "tmDelta": 2,
+          "currentRaw": 72,
+          "shadowRaw": 74,
+          "unchangedScores": {
+            "ability": 61,
+            "distance": 73,
+            "training": 69,
+            "course": 70,
+            "blood": 67.16329361059707,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-03",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.67,
+                  "weightedScore": 86.67
+                },
+                {
+                  "date": "2026-09-05",
+                  "course": "札幌",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 62.833999999999996,
+                  "weightedScore": 57.80728
+                },
+                {
+                  "date": "2026-08-15",
+                  "course": "札幌",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 69.83345454545454,
+                  "weightedScore": 58.660101818181815
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "札幌",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 34.338,
+                  "weightedScore": 26.096880000000002
+                },
+                {
+                  "date": "2026-07-05",
+                  "course": "函館",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.338,
+                  "weightedScore": 47.82983999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 55.412820363636364,
+              "normalizedAverage": 65.9676432900433
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 11,
+          "name": "ニシノジェダイ",
+          "currentForm": 56,
+          "shadowForm": 67,
+          "formDelta": 11,
+          "currentTm": 71,
+          "shadowTm": 73,
+          "tmDelta": 2,
+          "currentRaw": 71,
+          "shadowRaw": 73,
+          "unchangedScores": {
+            "ability": 61,
+            "distance": 70,
+            "training": 68,
+            "course": 60,
+            "blood": 65.1236,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-09-20",
+                  "course": "阪神",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 58.214,
+                  "weightedScore": 58.214
+                },
+                {
+                  "date": "2026-08-22",
+                  "course": "中京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 71.292,
+                  "weightedScore": 65.58864
+                },
+                {
+                  "date": "2026-06-28",
+                  "course": "小倉",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.27,
+                  "weightedScore": 70.7868
+                },
+                {
+                  "date": "2026-06-06",
+                  "course": "阪神",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 73.608,
+                  "weightedScore": 55.942080000000004
+                },
+                {
+                  "date": "2026-02-21",
+                  "course": "阪神",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 45.015,
+                  "weightedScore": 30.6102
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 56.22834400000001,
+              "normalizedAverage": 66.93850476190478
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 12,
+          "name": "ロケットパンチ",
+          "currentForm": 63,
+          "shadowForm": 75,
+          "formDelta": 12,
+          "currentTm": 74,
+          "shadowTm": 76,
+          "tmDelta": 2,
+          "currentRaw": 74,
+          "shadowRaw": 76,
+          "unchangedScores": {
+            "ability": 62,
+            "distance": 73,
+            "training": 67,
+            "course": 66,
+            "blood": 67.83886104929702,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-04",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.49199999999999,
+                  "weightedScore": 66.49199999999999
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.07,
+                  "weightedScore": 76.42439999999999
+                },
+                {
+                  "date": "2026-06-13",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.92,
+                  "weightedScore": 72.1728
+                },
+                {
+                  "date": "2026-04-11",
+                  "course": "福島",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 60.263999999999996,
+                  "weightedScore": 45.800639999999994
+                },
+                {
+                  "date": "2026-01-12",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 76.821,
+                  "weightedScore": 52.238279999999996
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 62.625623999999995,
+              "normalizedAverage": 74.55431428571428
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 13,
+          "name": "ハッコウイチウ",
+          "currentForm": 56,
+          "shadowForm": 66,
+          "formDelta": 10,
+          "currentTm": 70,
+          "shadowTm": 72,
+          "tmDelta": 2,
+          "currentRaw": 70,
+          "shadowRaw": 72,
+          "unchangedScores": {
+            "ability": 59,
+            "distance": 69,
+            "course": 65,
+            "blood": 64.94109783387933,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-21",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 41.04,
+                  "weightedScore": 41.04
+                },
+                {
+                  "date": "2026-08-22",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 71.872,
+                  "weightedScore": 66.12224
+                },
+                {
+                  "date": "2026-06-21",
+                  "course": "阪神",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 71.1648
+                },
+                {
+                  "date": "2026-05-24",
+                  "course": "京都",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 81.387,
+                  "weightedScore": 61.85412
+                },
+                {
+                  "date": "2026-03-14",
+                  "course": "阪神",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 57.06,
+                  "weightedScore": 38.800799999999995
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 55.796392000000004,
+              "normalizedAverage": 66.4242761904762
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 14,
+          "name": "ハクシンブライアン",
+          "currentForm": 68,
+          "shadowForm": 81,
+          "formDelta": 13,
+          "currentTm": 79,
+          "shadowTm": 81,
+          "tmDelta": 2,
+          "currentRaw": 78,
+          "shadowRaw": 80,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 80,
+            "course": 77,
+            "training": 66,
+            "blood": 63.918059988054125,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-08",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.67,
+                  "weightedScore": 86.67
+                },
+                {
+                  "date": "2026-06-14",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 78.696,
+                  "weightedScore": 72.40032000000001
+                },
+                {
+                  "date": "2026-05-16",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.11200000000001,
+                  "weightedScore": 67.29408000000001
+                },
+                {
+                  "date": "2026-04-26",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.46600000000001,
+                  "weightedScore": 61.154160000000005
+                },
+                {
+                  "date": "2026-03-22",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 76.988,
+                  "weightedScore": 52.351839999999996
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 67.97408,
+              "normalizedAverage": 80.92152380952383
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 15,
+          "name": "タケルハーロック",
+          "currentForm": 59,
+          "shadowForm": 70,
+          "formDelta": 11,
+          "currentTm": 74,
+          "shadowTm": 77,
+          "tmDelta": 3,
+          "currentRaw": 73,
+          "shadowRaw": 76,
+          "unchangedScores": {
+            "ability": 63,
+            "distance": 75,
+            "training": 66,
+            "course": 65,
+            "blood": 68.62409487521151,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-07",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 68.47145454545455,
+                  "weightedScore": 68.47145454545455
+                },
+                {
+                  "date": "2026-07-18",
+                  "course": "福島",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.626,
+                  "weightedScore": 64.97592
+                },
+                {
+                  "date": "2026-06-27",
+                  "course": "福島",
+                  "weight": 0.84,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 55.09400000000001,
+                  "weightedScore": 46.278960000000005
+                },
+                {
+                  "date": "2026-05-03",
+                  "course": "新潟",
+                  "weight": 0.76,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 82.92,
+                  "weightedScore": 63.019200000000005
+                },
+                {
+                  "date": "2026-04-04",
+                  "course": "阪神",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 75.9,
+                  "weightedScore": 51.612
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 58.87150690909092,
+              "normalizedAverage": 70.08512727272729
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "raceId": "2026-11-30-tokyo-11R",
+      "date": "2026-11-30",
+      "time": "15:25",
+      "track": "東京",
+      "number": 11,
+      "name": "初冬ステークス",
+      "currentLeader": 4,
+      "shadowLeader": 4,
+      "leaderChanged": false,
+      "horses": [
+        {
+          "number": 1,
+          "name": "ヴァンドーム",
+          "currentForm": 62,
+          "shadowForm": 74,
+          "formDelta": 12,
+          "currentTm": 77,
+          "shadowTm": 79,
+          "tmDelta": 2,
+          "currentRaw": 76,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 79,
+            "course": 76,
+            "training": 63,
+            "blood": 66.0113394891339,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-17",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 68.654,
+                  "weightedScore": 68.654
+                },
+                {
+                  "date": "2026-06-13",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 75.30000000000001,
+                  "weightedScore": 69.27600000000001
+                },
+                {
+                  "date": "2026-05-31",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 79.3,
+                  "weightedScore": 66.612
+                },
+                {
+                  "date": "2026-04-18",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.57292307692308,
+                  "weightedScore": 53.635421538461536
+                },
+                {
+                  "date": "2026-02-14",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 76.31700000000001,
+                  "weightedScore": 51.89556
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 62.01459630769231,
+              "normalizedAverage": 73.82690036630038
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 2,
+          "name": "エブリーポッシブル",
+          "currentForm": 65,
+          "shadowForm": 77,
+          "formDelta": 12,
+          "currentTm": 77,
+          "shadowTm": 80,
+          "tmDelta": 3,
+          "currentRaw": 76,
+          "shadowRaw": 79,
+          "unchangedScores": {
+            "ability": 68,
+            "distance": 74,
+            "training": 70,
+            "course": 67,
+            "blood": 68.17359361059707,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-09-19",
+                  "course": "阪神",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 70.32900000000001,
+                  "weightedScore": 70.32900000000001
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "中京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.62,
+                  "weightedScore": 78.77040000000001
+                },
+                {
+                  "date": "2026-05-06",
+                  "course": null,
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 71.91127272727273,
+                  "weightedScore": 60.405469090909094
+                },
+                {
+                  "date": "2026-04-05",
+                  "course": "阪神",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 73.65,
+                  "weightedScore": 55.974000000000004
+                },
+                {
+                  "date": "2026-02-01",
+                  "course": "京都",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.02,
+                  "weightedScore": 57.813599999999994
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 64.65849381818182,
+              "normalizedAverage": 76.97439740259742
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 3,
+          "name": "オンザムービー",
+          "currentForm": 70,
+          "shadowForm": 83,
+          "formDelta": 13,
+          "currentTm": 78,
+          "shadowTm": 81,
+          "tmDelta": 3,
+          "currentRaw": 78,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 68,
+            "distance": 79,
+            "course": 72,
+            "training": 65,
+            "blood": 66.5489,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-04",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.745,
+                  "weightedScore": 83.745
+                },
+                {
+                  "date": "2026-08-29",
+                  "course": "札幌",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.67,
+                  "weightedScore": 79.7364
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "札幌",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.07,
+                  "weightedScore": 72.29879999999999
+                },
+                {
+                  "date": "2026-06-13",
+                  "course": "函館",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.37,
+                  "weightedScore": 65.6412
+                },
+                {
+                  "date": "2026-05-17",
+                  "course": "京都",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 71.112,
+                  "weightedScore": 48.35615999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 69.95551199999998,
+              "normalizedAverage": 83.28037142857143
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 4,
+          "name": "ザーフィル",
+          "currentForm": 67,
+          "shadowForm": 79,
+          "formDelta": 12,
+          "currentTm": 80,
+          "shadowTm": 82,
+          "tmDelta": 2,
+          "currentRaw": 79,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 69,
+            "distance": 80,
+            "training": 71,
+            "course": 79,
+            "blood": 65,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-04",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.67,
+                  "weightedScore": 86.67
+                },
+                {
+                  "date": "2026-06-06",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.92,
+                  "weightedScore": 79.0464
+                },
+                {
+                  "date": "2026-04-25",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.09100000000001,
+                  "weightedScore": 69.79644
+                },
+                {
+                  "date": "2026-02-15",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 81.98123076923076,
+                  "weightedScore": 62.30573538461538
+                },
+                {
+                  "date": "2025-12-06",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 52.256727272727275,
+                  "weightedScore": 35.53457454545455
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 66.670629986014,
+              "normalizedAverage": 79.36979760239764
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 5,
+          "name": "ジュワネング",
+          "currentForm": 59,
+          "shadowForm": 70,
+          "formDelta": 11,
+          "currentTm": 75,
+          "shadowTm": 77,
+          "tmDelta": 2,
+          "currentRaw": 75,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 73,
+            "course": 77,
+            "training": 68,
+            "blood": 65,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-01",
+                  "course": null,
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 43.352,
+                  "weightedScore": 43.352
+                },
+                {
+                  "date": "2026-06-17",
+                  "course": null,
+                  "weight": 0.92,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 80.208,
+                  "weightedScore": 73.79136
+                },
+                {
+                  "date": "2026-05-17",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.97,
+                  "weightedScore": 73.0548
+                },
+                {
+                  "date": "2026-03-08",
+                  "course": "阪神",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 62.483999999999995,
+                  "weightedScore": 47.48784
+                },
+                {
+                  "date": "2026-02-01",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.57,
+                  "weightedScore": 57.50759999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 59.03872,
+              "normalizedAverage": 70.28419047619049
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 6,
+          "name": "シャパリュ",
+          "currentForm": 56,
+          "shadowForm": 67,
+          "formDelta": 11,
+          "currentTm": 70,
+          "shadowTm": 72,
+          "tmDelta": 2,
+          "currentRaw": 70,
+          "shadowRaw": 72,
+          "unchangedScores": {
+            "ability": 59,
+            "distance": 70,
+            "training": 63,
+            "course": 65,
+            "blood": 62.33755221978985,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-11",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.888,
+                  "weightedScore": 66.888
+                },
+                {
+                  "date": "2026-06-06",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 51.068,
+                  "weightedScore": 46.98256
+                },
+                {
+                  "date": "2026-04-25",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 52.86,
+                  "weightedScore": 44.4024
+                },
+                {
+                  "date": "2025-11-30",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.92,
+                  "weightedScore": 65.2992
+                },
+                {
+                  "date": "2025-11-15",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 81.98700000000001,
+                  "weightedScore": 55.75116
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 55.86466399999999,
+              "normalizedAverage": 66.50555238095238
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 7,
+          "name": "ジェイエルマスター",
+          "currentForm": 58,
+          "shadowForm": 69,
+          "formDelta": 11,
+          "currentTm": 75,
+          "shadowTm": 77,
+          "tmDelta": 2,
+          "currentRaw": 75,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 76,
+            "course": 76,
+            "training": 66,
+            "blood": 67.85523787149398,
+            "pace": 72
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-24",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.687,
+                  "weightedScore": 84.687
+                },
+                {
+                  "date": "2026-07-12",
+                  "course": "福島",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 59.5270909090909,
+                  "weightedScore": 54.76492363636363
+                },
+                {
+                  "date": "2026-05-24",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 51.464,
+                  "weightedScore": 43.22976
+                },
+                {
+                  "date": "2026-01-31",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.33,
+                  "weightedScore": 50.4108
+                },
+                {
+                  "date": "2025-12-28",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.27,
+                  "weightedScore": 57.30359999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 58.07921672727273,
+              "normalizedAverage": 69.14192467532469
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 8,
+          "name": "ヘリオトロープ",
+          "currentForm": 65,
+          "shadowForm": 77,
+          "formDelta": 12,
+          "currentTm": 79,
+          "shadowTm": 82,
+          "tmDelta": 3,
+          "currentRaw": 78,
+          "shadowRaw": 81,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 80,
+            "training": 76,
+            "course": 77,
+            "blood": 68.55535647035347,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-18",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.27,
+                  "weightedScore": 87.27
+                },
+                {
+                  "date": "2026-08-02",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 68.888,
+                  "weightedScore": 63.37696000000001
+                },
+                {
+                  "date": "2026-06-07",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 66.438,
+                  "weightedScore": 55.80792
+                },
+                {
+                  "date": "2026-05-02",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.82,
+                  "weightedScore": 63.703199999999995
+                },
+                {
+                  "date": "2026-02-14",
+                  "course": "東京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 79.812,
+                  "weightedScore": 54.27215999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 64.88604799999999,
+              "normalizedAverage": 77.24529523809524
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 9,
+          "name": "コスモストーム",
+          "currentForm": 68,
+          "shadowForm": 81,
+          "formDelta": 13,
+          "currentTm": 77,
+          "shadowTm": 79,
+          "tmDelta": 2,
+          "currentRaw": 76,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 67,
+            "distance": 78,
+            "course": 69,
+            "training": 53,
+            "blood": 67.76587016320035,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-14",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.22,
+                  "weightedScore": 86.22
+                },
+                {
+                  "date": "2026-10-18",
+                  "course": "東京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 74.61266666666667,
+                  "weightedScore": 68.64365333333333
+                },
+                {
+                  "date": "2026-08-16",
+                  "course": "中京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 82.887,
+                  "weightedScore": 69.62508
+                },
+                {
+                  "date": "2026-07-18",
+                  "course": "小倉",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 82.27,
+                  "weightedScore": 62.5252
+                },
+                {
+                  "date": "2026-06-28",
+                  "course": "小倉",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.86200000000001,
+                  "weightedScore": 52.94616
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 67.99201866666667,
+              "normalizedAverage": 80.94287936507939
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 10,
+          "name": "オクトーバーナイン",
+          "currentForm": 57,
+          "shadowForm": 67,
+          "formDelta": 10,
+          "currentTm": 73,
+          "shadowTm": 75,
+          "tmDelta": 2,
+          "currentRaw": 73,
+          "shadowRaw": 75,
+          "unchangedScores": {
+            "ability": 61,
+            "distance": 72,
+            "training": 69,
+            "course": 76,
+            "blood": 64.5164393664293,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-25",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.22,
+                  "weightedScore": 86.22
+                },
+                {
+                  "date": "2026-08-30",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 36.870000000000005,
+                  "weightedScore": 33.92040000000001
+                },
+                {
+                  "date": "2026-06-20",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.12,
+                  "weightedScore": 73.1808
+                },
+                {
+                  "date": "2026-05-30",
+                  "course": "東京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 69.03,
+                  "weightedScore": 52.4628
+                },
+                {
+                  "date": "2026-03-14",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 55.422000000000004,
+                  "weightedScore": 37.68696
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 56.694192,
+              "normalizedAverage": 67.49308571428573
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 11,
+          "name": "ザックザク",
+          "currentForm": 66,
+          "shadowForm": 79,
+          "formDelta": 13,
+          "currentTm": 78,
+          "shadowTm": 80,
+          "tmDelta": 2,
+          "currentRaw": 77,
+          "shadowRaw": 79,
+          "unchangedScores": {
+            "ability": 66,
+            "distance": 77,
+            "training": 72,
+            "course": 65,
+            "blood": 67.95565075193431,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-04",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 86.52,
+                  "weightedScore": 86.52
+                },
+                {
+                  "date": "2026-09-06",
+                  "course": "阪神",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 71.583,
+                  "weightedScore": 65.85636
+                },
+                {
+                  "date": "2026-07-25",
+                  "course": "中京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.04599999999999,
+                  "weightedScore": 64.71864
+                },
+                {
+                  "date": "2026-03-22",
+                  "course": "阪神",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 74.984,
+                  "weightedScore": 56.98784
+                },
+                {
+                  "date": "2026-02-21",
+                  "course": "阪神",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 85.77,
+                  "weightedScore": 58.32359999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 66.48128799999999,
+              "normalizedAverage": 79.14439047619048
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 12,
+          "name": "スマートスピア",
+          "currentForm": 62,
+          "shadowForm": 74,
+          "formDelta": 12,
+          "currentTm": 75,
+          "shadowTm": 78,
+          "tmDelta": 3,
+          "currentRaw": 75,
+          "shadowRaw": 78,
+          "unchangedScores": {
+            "ability": 65,
+            "distance": 76,
+            "training": 68,
+            "course": 75,
+            "blood": 66.02715598721113,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-11-01",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 87.27,
+                  "weightedScore": 87.27
+                },
+                {
+                  "date": "2026-08-22",
+                  "course": "中京",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 67.188,
+                  "weightedScore": 61.812960000000004
+                },
+                {
+                  "date": "2026-06-14",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 78.946,
+                  "weightedScore": 66.31464
+                },
+                {
+                  "date": "2026-05-16",
+                  "course": "新潟",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 50.69133333333333,
+                  "weightedScore": 38.52541333333333
+                },
+                {
+                  "date": "2026-03-14",
+                  "course": "中京",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 83.07,
+                  "weightedScore": 56.48759999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 62.08212266666667,
+              "normalizedAverage": 73.9072888888889
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 13,
+          "name": "エイブラムス",
+          "currentForm": 59,
+          "shadowForm": 70,
+          "formDelta": 11,
+          "currentTm": 71,
+          "shadowTm": 74,
+          "tmDelta": 3,
+          "currentRaw": 71,
+          "shadowRaw": 74,
+          "unchangedScores": {
+            "ability": 60,
+            "distance": 70,
+            "training": 67,
+            "course": 65,
+            "blood": 63.88150638940292,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-04",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.07900000000001,
+                  "weightedScore": 77.07900000000001
+                },
+                {
+                  "date": "2026-08-01",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 60.972,
+                  "weightedScore": 56.094240000000006
+                },
+                {
+                  "date": "2026-05-17",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 69.363,
+                  "weightedScore": 58.26492
+                },
+                {
+                  "date": "2026-03-29",
+                  "course": "中京",
+                  "weight": 0.76,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 59.226000000000006,
+                  "weightedScore": 45.01176
+                },
+                {
+                  "date": "2026-02-12",
+                  "course": null,
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.72,
+                  "weightedScore": 57.60959999999999
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 58.811904000000006,
+              "normalizedAverage": 70.01417142857144
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 14,
+          "name": "リバートゥルー",
+          "currentForm": 61,
+          "shadowForm": 73,
+          "formDelta": 12,
+          "currentTm": 74,
+          "shadowTm": 77,
+          "tmDelta": 3,
+          "currentRaw": 74,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 64,
+            "distance": 73,
+            "training": 68,
+            "course": 72,
+            "blood": 66.70360989825535,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-24",
+                  "course": "東京",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 79.854,
+                  "weightedScore": 79.854
+                },
+                {
+                  "date": "2026-08-23",
+                  "course": "新潟",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 68.2,
+                  "weightedScore": 62.74400000000001
+                },
+                {
+                  "date": "2026-05-10",
+                  "course": "東京",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.11200000000001,
+                  "weightedScore": 64.77408000000001
+                },
+                {
+                  "date": "2026-03-21",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.70046153846154,
+                  "weightedScore": 59.05235076923077
+                },
+                {
+                  "date": "2026-01-17",
+                  "course": "中山",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 58.431000000000004,
+                  "weightedScore": 39.73308
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 61.231502153846165,
+              "normalizedAverage": 72.89464542124546
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 15,
+          "name": "タイセイレスポンス",
+          "currentForm": 50,
+          "shadowForm": 59,
+          "formDelta": 9,
+          "currentTm": 69,
+          "shadowTm": 71,
+          "tmDelta": 2,
+          "currentRaw": 69,
+          "shadowRaw": 71,
+          "unchangedScores": {
+            "ability": 60,
+            "training": 69,
+            "distance": 67,
+            "course": 62,
+            "blood": 65.18125598721113,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-08-16",
+                  "course": "新潟",
+                  "weight": 1,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 54.967999999999996,
+                  "weightedScore": 54.967999999999996
+                },
+                {
+                  "date": "2026-07-18",
+                  "course": "小倉",
+                  "weight": 0.92,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 66.476,
+                  "weightedScore": 61.157920000000004
+                },
+                {
+                  "date": "2026-05-17",
+                  "course": "新潟",
+                  "weight": 0.84,
+                  "distanceFitBonus": -3,
+                  "performanceScore": 63.464,
+                  "weightedScore": 53.30976
+                },
+                {
+                  "date": "2026-03-29",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 1,
+                  "performanceScore": 63.2,
+                  "weightedScore": 48.032000000000004
+                },
+                {
+                  "date": "2026-02-10",
+                  "course": "京都",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 44.87953846153846,
+                  "weightedScore": 30.51808615384615
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 49.59715323076923,
+              "normalizedAverage": 59.04423003663005
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        },
+        {
+          "number": 16,
+          "name": "ジューンエオス",
+          "currentForm": 63,
+          "shadowForm": 75,
+          "formDelta": 12,
+          "currentTm": 75,
+          "shadowTm": 77,
+          "tmDelta": 2,
+          "currentRaw": 75,
+          "shadowRaw": 77,
+          "unchangedScores": {
+            "ability": 63,
+            "distance": 77,
+            "training": 68,
+            "course": 71,
+            "blood": 65.121,
+            "pace": 73
+          },
+          "evidence": {
+            "central": {
+              "runs": [
+                {
+                  "date": "2026-10-17",
+                  "course": "京都",
+                  "weight": 1,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 81.608,
+                  "weightedScore": 81.608
+                },
+                {
+                  "date": "2026-07-19",
+                  "course": "小倉",
+                  "weight": 0.92,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 80.991,
+                  "weightedScore": 74.51172
+                },
+                {
+                  "date": "2026-06-27",
+                  "course": "小倉",
+                  "weight": 0.84,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 77.35,
+                  "weightedScore": 64.97399999999999
+                },
+                {
+                  "date": "2026-03-21",
+                  "course": "中山",
+                  "weight": 0.76,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 47.72630769230769,
+                  "weightedScore": 36.27199384615385
+                },
+                {
+                  "date": "2026-02-28",
+                  "course": "小倉",
+                  "weight": 0.6799999999999999,
+                  "distanceFitBonus": 4,
+                  "performanceScore": 84.87,
+                  "weightedScore": 57.7116
+                }
+              ],
+              "count": 5,
+              "totalWeight": 4.199999999999999,
+              "legacyAverage": 63.01546276923076,
+              "normalizedAverage": 75.01840805860806
+            },
+            "local": {
+              "runs": [],
+              "count": 0,
+              "totalWeight": 0,
+              "legacyAverage": null,
+              "normalizedAverage": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "predictionSha256": "475c9e664ab8c5700c92349e0a4a7fe48c9bb7bb1589fd9a502d35a110c87206"
+}

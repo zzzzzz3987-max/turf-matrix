@@ -4,20 +4,20 @@
   "source": "jv-link-all-races",
   "pairOdds": {
     "status": "available",
-    "generatedAt": "2026-11-29T20:09:20.9289679+09:00",
+    "generatedAt": "2026-11-30T09:43:54.4069513+09:00",
     "source": "JV-Link 0B32/O2 + 0B33/O3",
     "combinations": 2566
   },
   "engineFingerprint": {
     "schemaVersion": 2,
-    "id": "tmx-dfd774bf44e174ff",
-    "sha256": "dfd774bf44e174ffd83bd0e1f482e2d6af080e90c725c5dd0c671c448b5cf06a",
+    "id": "tmx-82d141889f0a2ad4",
+    "sha256": "82d141889f0a2ad4dd7f99add0d70bf5a46a4c77a9d114c8f648fd98554b1e68",
     "fileCount": 114
   },
   "selectionFingerprint": {
     "schemaVersion": 2,
-    "id": "tmx-0b5cbe78c981a031",
-    "sha256": "0b5cbe78c981a0312f072295b2d678d573007c403315863c23cea01b1a2ebb08",
+    "id": "tmx-89a7d71094e20a1b",
+    "sha256": "89a7d71094e20a1b57d22021a8eaf287eb3eaaa8af2198bda6d4546813230726",
     "fileCount": 10
   },
   "thresholds": {
@@ -49,10 +49,10 @@
         "id": "2611300108",
         "number": 8,
         "name": "エコロブラン",
-        "tmIndex": 78,
+        "tmIndex": 80,
         "popularity": 1,
-        "odds": 1.9,
-        "ev": 0.356751290425604,
+        "odds": 1.4,
+        "ev": 0.29367856187548413,
         "marketGap": 0,
         "source": "index1"
       },
@@ -63,11 +63,23 @@
           "name": "クールランナー",
           "tmIndex": 73,
           "popularity": 3,
-          "odds": 8.4,
-          "ev": 0.9919483053745715,
+          "odds": 5.4,
+          "ev": 0.5967165467258964,
           "marketGap": 1,
           "source": "index",
           "indexRank": 2
+        },
+        {
+          "id": "2611300110",
+          "number": 10,
+          "name": "サザンヴィターレ",
+          "tmIndex": 70,
+          "popularity": 6,
+          "odds": 50.1,
+          "ev": 4.127036464731811,
+          "marketGap": 3,
+          "source": "index",
+          "indexRank": 3
         },
         {
           "id": "2611300111",
@@ -75,33 +87,21 @@
           "name": "ミーアキース",
           "tmIndex": 70,
           "popularity": 2,
-          "odds": 4.4,
-          "ev": 0.38733673686465686,
+          "odds": 4.7,
+          "ev": 0.38716709349779466,
           "marketGap": -1,
-          "source": "index",
-          "indexRank": 3
-        },
-        {
-          "id": "2611300110",
-          "number": 10,
-          "name": "サザンヴィターレ",
-          "tmIndex": 69,
-          "popularity": 7,
-          "odds": 22.7,
-          "ev": 1.8068380397001171,
-          "marketGap": 3,
           "source": "index",
           "indexRank": 4
         },
         {
-          "id": "2611300116",
-          "number": 16,
-          "name": "ジェラシックパーク",
+          "id": "2611300112",
+          "number": 12,
+          "name": "ベールダウン",
           "tmIndex": 69,
           "popularity": 4,
-          "odds": 11.1,
-          "ev": 0.883519922496533,
-          "marketGap": 0,
+          "odds": 20.7,
+          "ev": 1.5418008500797205,
+          "marketGap": -1,
           "source": "index",
           "indexRank": 5
         }
@@ -112,10 +112,10 @@
           "id": "2611300108",
           "number": 8,
           "name": "エコロブラン",
-          "tmIndex": 78,
+          "tmIndex": 80,
           "popularity": 1,
-          "odds": 1.9,
-          "ev": 0.356751290425604,
+          "odds": 1.4,
+          "ev": 0.29367856187548413,
           "marketGap": 0,
           "source": "leader-contender"
         }
@@ -127,8 +127,8 @@
           "name": "クールランナー",
           "tmIndex": 73,
           "popularity": 3,
-          "odds": 8.4,
-          "ev": 0.9919483053745715,
+          "odds": 5.4,
+          "ev": 0.5967165467258964,
           "marketGap": 1,
           "source": "index2"
         },
@@ -138,8 +138,8 @@
           "name": "ミーアキース",
           "tmIndex": 70,
           "popularity": 2,
-          "odds": 4.4,
-          "ev": 0.38733673686465686,
+          "odds": 4.7,
+          "ev": 0.38716709349779466,
           "marketGap": -1,
           "source": "evidence",
           "selectionScore": 70,
@@ -152,20 +152,10 @@
           }
         }
       ],
-      "valueWatch": {
-        "id": "2611300115",
-        "number": 15,
-        "name": "ヘヴンリーワールド",
-        "tmIndex": 64,
-        "popularity": 11,
-        "odds": 54.4,
-        "ev": 2.5574576483431595,
-        "marketGap": 4,
-        "source": "valueWatch"
-      },
+      "valueWatch": null,
       "valuePending": false,
       "topConfidence": "mid",
-      "indexGap": 5,
+      "indexGap": 7,
       "ticketOdds": {
         "quinella": {
           "type": "quinella",
@@ -173,10 +163,10 @@
             8,
             14
           ],
-          "minOdds": 4.6,
-          "maxOdds": 4.6,
-          "popularity": 2,
-          "updatedAt": "2026-11-29T20:09",
+          "minOdds": 3,
+          "maxOdds": 3,
+          "popularity": 1,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -186,10 +176,10 @@
             8,
             11
           ],
-          "minOdds": 2.3,
-          "maxOdds": 2.6,
+          "minOdds": 1.6,
+          "maxOdds": 2,
           "popularity": 2,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -199,10 +189,10 @@
             8,
             14
           ],
-          "minOdds": 2,
-          "maxOdds": 2.3,
+          "minOdds": 1.5,
+          "maxOdds": 1.9,
           "popularity": 1,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -212,10 +202,10 @@
             8,
             11
           ],
-          "minOdds": 2.3,
-          "maxOdds": 2.6,
+          "minOdds": 1.6,
+          "maxOdds": 2,
           "popularity": 2,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -226,10 +216,10 @@
           "id": "2611300108",
           "number": 8,
           "name": "エコロブラン",
-          "tmIndex": 78,
+          "tmIndex": 80,
           "popularity": 1,
-          "odds": 1.9,
-          "ev": 0.356751290425604,
+          "odds": 1.4,
+          "ev": 0.29367856187548413,
           "marketGap": 0,
           "source": "index1"
         },
@@ -240,11 +230,23 @@
             "name": "クールランナー",
             "tmIndex": 73,
             "popularity": 3,
-            "odds": 8.4,
-            "ev": 0.9919483053745715,
+            "odds": 5.4,
+            "ev": 0.5967165467258964,
             "marketGap": 1,
             "source": "index",
             "indexRank": 2
+          },
+          {
+            "id": "2611300110",
+            "number": 10,
+            "name": "サザンヴィターレ",
+            "tmIndex": 70,
+            "popularity": 6,
+            "odds": 50.1,
+            "ev": 4.127036464731811,
+            "marketGap": 3,
+            "source": "index",
+            "indexRank": 3
           },
           {
             "id": "2611300111",
@@ -252,36 +254,14 @@
             "name": "ミーアキース",
             "tmIndex": 70,
             "popularity": 2,
-            "odds": 4.4,
-            "ev": 0.38733673686465686,
+            "odds": 4.7,
+            "ev": 0.38716709349779466,
             "marketGap": -1,
-            "source": "index",
-            "indexRank": 3
-          },
-          {
-            "id": "2611300110",
-            "number": 10,
-            "name": "サザンヴィターレ",
-            "tmIndex": 69,
-            "popularity": 7,
-            "odds": 22.7,
-            "ev": 1.8068380397001171,
-            "marketGap": 3,
             "source": "index",
             "indexRank": 4
           }
         ],
-        "valueHorse": {
-          "id": "2611300115",
-          "number": 15,
-          "name": "ヘヴンリーワールド",
-          "tmIndex": 64,
-          "popularity": 11,
-          "odds": 54.4,
-          "ev": 2.5574576483431595,
-          "marketGap": 4,
-          "source": "valueWatch"
-        },
+        "valueHorse": null,
         "tickets": [
           {
             "type": "win",
@@ -294,15 +274,6 @@
             "type": "trio",
             "numbers": [
               8,
-              11,
-              14
-            ],
-            "units": 1
-          },
-          {
-            "type": "trio",
-            "numbers": [
-              8,
               10,
               14
             ],
@@ -312,8 +283,8 @@
             "type": "trio",
             "numbers": [
               8,
-              14,
-              15
+              11,
+              14
             ],
             "units": 1
           },
@@ -325,38 +296,20 @@
               11
             ],
             "units": 1
-          },
-          {
-            "type": "trio",
-            "numbers": [
-              8,
-              11,
-              15
-            ],
-            "units": 1
-          },
-          {
-            "type": "trio",
-            "numbers": [
-              8,
-              10,
-              15
-            ],
-            "units": 1
           }
         ],
-        "totalUnits": 7,
+        "totalUnits": 4,
         "status": "ready"
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 74.9,
+        "score": 78.3,
         "coverage": 1,
         "components": {
-          "axisIndex": 78,
-          "indexGap": 5,
-          "gapStrength": 80,
-          "axisCore": 68.7,
+          "axisIndex": 80,
+          "indexGap": 7,
+          "gapStrength": 92,
+          "axisCore": 70.4,
           "conditionFit": 71,
           "opponentDepth": 71.7
         }
@@ -381,47 +334,47 @@
         "id": "2611300216",
         "number": 16,
         "name": "ポルターガイスト",
-        "tmIndex": 76,
+        "tmIndex": 77,
         "popularity": 2,
-        "odds": 4.7,
-        "ev": 0.5456811998572929,
+        "odds": 4.2,
+        "ev": 0.5123859641361141,
         "marketGap": 1,
         "source": "index1"
       },
       "battleCandidates": [
+        {
+          "id": "2611300213",
+          "number": 13,
+          "name": "サンゴート",
+          "tmIndex": 74,
+          "popularity": 9,
+          "odds": 51.1,
+          "ev": 4.7201499569953755,
+          "marketGap": 7,
+          "source": "index",
+          "indexRank": 2
+        },
+        {
+          "id": "2611300214",
+          "number": 14,
+          "name": "ドナズエクリプス",
+          "tmIndex": 74,
+          "popularity": 4,
+          "odds": 8.9,
+          "ev": 0.8221004817467483,
+          "marketGap": 2,
+          "source": "index",
+          "indexRank": 3
+        },
         {
           "id": "2611300203",
           "number": 3,
           "name": "ウィクフォード",
           "tmIndex": 73,
           "popularity": 1,
-          "odds": 2.5,
-          "ev": 0.21895053820575566,
-          "marketGap": -1,
-          "source": "index",
-          "indexRank": 2
-        },
-        {
-          "id": "2611300213",
-          "number": 13,
-          "name": "サンゴート",
-          "tmIndex": 73,
-          "popularity": 12,
-          "odds": 70.9,
-          "ev": 6.209437263515231,
-          "marketGap": 10,
-          "source": "index",
-          "indexRank": 3
-        },
-        {
-          "id": "2611300214",
-          "number": 14,
-          "name": "ドナズエクリプス",
-          "tmIndex": 73,
-          "popularity": 7,
-          "odds": 24.3,
-          "ev": 2.1281992313599454,
-          "marketGap": 5,
+          "odds": 2.9,
+          "ev": 0.24354032243213564,
+          "marketGap": -3,
           "source": "index",
           "indexRank": 4
         },
@@ -430,10 +383,10 @@
           "number": 8,
           "name": "テンポアニマート",
           "tmIndex": 72,
-          "popularity": 3,
-          "odds": 5,
-          "ev": 0.3975973369705186,
-          "marketGap": -2,
+          "popularity": 2,
+          "odds": 4.2,
+          "ev": 0.32025035759481296,
+          "marketGap": -3,
           "source": "index",
           "indexRank": 5
         }
@@ -444,42 +397,42 @@
           "id": "2611300216",
           "number": 16,
           "name": "ポルターガイスト",
-          "tmIndex": 76,
+          "tmIndex": 77,
           "popularity": 2,
-          "odds": 4.7,
-          "ev": 0.5456811998572929,
+          "odds": 4.2,
+          "ev": 0.5123859641361141,
           "marketGap": 1,
           "source": "leader-contender"
         }
       ],
       "opponents": [
         {
+          "id": "2611300213",
+          "number": 13,
+          "name": "サンゴート",
+          "tmIndex": 74,
+          "popularity": 9,
+          "odds": 51.1,
+          "ev": 4.7201499569953755,
+          "marketGap": 7,
+          "source": "index2"
+        },
+        {
           "id": "2611300203",
           "number": 3,
           "name": "ウィクフォード",
           "tmIndex": 73,
           "popularity": 1,
-          "odds": 2.5,
-          "ev": 0.21895053820575566,
-          "marketGap": -1,
-          "source": "index2"
-        },
-        {
-          "id": "2611300208",
-          "number": 8,
-          "name": "テンポアニマート",
-          "tmIndex": 72,
-          "popularity": 3,
-          "odds": 5,
-          "ev": 0.3975973369705186,
-          "marketGap": -2,
+          "odds": 2.9,
+          "ev": 0.24354032243213564,
+          "marketGap": -3,
           "source": "evidence",
-          "selectionScore": 68,
+          "selectionScore": 70.75,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 66,
-            "form": 68,
-            "training": 65,
+            "ability": 69,
+            "form": 72,
+            "training": 69,
             "pace": 73
           }
         }
@@ -492,52 +445,52 @@
         "quinella": {
           "type": "quinella",
           "numbers": [
-            3,
+            13,
             16
           ],
-          "minOdds": 8.3,
-          "maxOdds": 8.3,
-          "popularity": 2,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 76,
+          "maxOdds": 76,
+          "popularity": 21,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
         "wide": {
           "type": "wide",
           "numbers": [
-            8,
+            3,
             16
           ],
-          "minOdds": 4.8,
-          "maxOdds": 5.3,
-          "popularity": 2,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 3.5,
+          "maxOdds": 4,
+          "popularity": 4,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
         "wideOpponent1": {
           "type": "wide",
           "numbers": [
-            3,
+            13,
             16
           ],
-          "minOdds": 5.1,
-          "maxOdds": 5.6,
-          "popularity": 4,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 19.9,
+          "maxOdds": 21.7,
+          "popularity": 21,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
         "wideOpponent2": {
           "type": "wide",
           "numbers": [
-            8,
+            3,
             16
           ],
-          "minOdds": 4.8,
-          "maxOdds": 5.3,
-          "popularity": 2,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 3.5,
+          "maxOdds": 4,
+          "popularity": 4,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -548,47 +501,47 @@
           "id": "2611300216",
           "number": 16,
           "name": "ポルターガイスト",
-          "tmIndex": 76,
+          "tmIndex": 77,
           "popularity": 2,
-          "odds": 4.7,
-          "ev": 0.5456811998572929,
+          "odds": 4.2,
+          "ev": 0.5123859641361141,
           "marketGap": 1,
           "source": "index1"
         },
         "opponents": [
+          {
+            "id": "2611300213",
+            "number": 13,
+            "name": "サンゴート",
+            "tmIndex": 74,
+            "popularity": 9,
+            "odds": 51.1,
+            "ev": 4.7201499569953755,
+            "marketGap": 7,
+            "source": "index",
+            "indexRank": 2
+          },
+          {
+            "id": "2611300214",
+            "number": 14,
+            "name": "ドナズエクリプス",
+            "tmIndex": 74,
+            "popularity": 4,
+            "odds": 8.9,
+            "ev": 0.8221004817467483,
+            "marketGap": 2,
+            "source": "index",
+            "indexRank": 3
+          },
           {
             "id": "2611300203",
             "number": 3,
             "name": "ウィクフォード",
             "tmIndex": 73,
             "popularity": 1,
-            "odds": 2.5,
-            "ev": 0.21895053820575566,
-            "marketGap": -1,
-            "source": "index",
-            "indexRank": 2
-          },
-          {
-            "id": "2611300213",
-            "number": 13,
-            "name": "サンゴート",
-            "tmIndex": 73,
-            "popularity": 12,
-            "odds": 70.9,
-            "ev": 6.209437263515231,
-            "marketGap": 10,
-            "source": "index",
-            "indexRank": 3
-          },
-          {
-            "id": "2611300214",
-            "number": 14,
-            "name": "ドナズエクリプス",
-            "tmIndex": 73,
-            "popularity": 7,
-            "odds": 24.3,
-            "ev": 2.1281992313599454,
-            "marketGap": 5,
+            "odds": 2.9,
+            "ev": 0.24354032243213564,
+            "marketGap": -3,
             "source": "index",
             "indexRank": 4
           }
@@ -605,16 +558,7 @@
           {
             "type": "trio",
             "numbers": [
-              3,
               13,
-              16
-            ],
-            "units": 1
-          },
-          {
-            "type": "trio",
-            "numbers": [
-              3,
               14,
               16
             ],
@@ -623,7 +567,16 @@
           {
             "type": "trio",
             "numbers": [
+              3,
               13,
+              16
+            ],
+            "units": 1
+          },
+          {
+            "type": "trio",
+            "numbers": [
+              3,
               14,
               16
             ],
@@ -635,15 +588,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 71.1,
+        "score": 72,
         "coverage": 1,
         "components": {
-          "axisIndex": 76,
+          "axisIndex": 77,
           "indexGap": 3,
           "gapStrength": 68,
-          "axisCore": 67.9,
+          "axisCore": 69.3,
           "conditionFit": 67.5,
-          "opponentDepth": 70.8
+          "opponentDepth": 72.5
         }
       }
     },
@@ -666,11 +619,11 @@
         "id": "2611300305",
         "number": 5,
         "name": "アオイノリプー",
-        "tmIndex": 72,
-        "popularity": 7,
-        "odds": 23.3,
-        "ev": 2.3866876630249485,
-        "marketGap": 6,
+        "tmIndex": 73,
+        "popularity": 3,
+        "odds": 12.3,
+        "ev": 1.3215588093392825,
+        "marketGap": 2,
         "source": "index1"
       },
       "battleCandidates": [
@@ -678,11 +631,11 @@
           "id": "2611300307",
           "number": 7,
           "name": "シャインフォード",
-          "tmIndex": 72,
-          "popularity": 3,
-          "odds": 13,
-          "ev": 1.331628309842246,
-          "marketGap": 2,
+          "tmIndex": 73,
+          "popularity": 5,
+          "odds": 16.2,
+          "ev": 1.7405896513249084,
+          "marketGap": 4,
           "source": "index",
           "indexRank": 2
         },
@@ -690,10 +643,10 @@
           "id": "2611300308",
           "number": 8,
           "name": "サトノフルーク",
-          "tmIndex": 72,
+          "tmIndex": 73,
           "popularity": 1,
-          "odds": 2.4,
-          "ev": 0.24583907258626078,
+          "odds": 1.5,
+          "ev": 0.16116570845601005,
           "marketGap": 0,
           "source": "index",
           "indexRank": 3
@@ -704,9 +657,9 @@
           "name": "ポッドコーディア",
           "tmIndex": 72,
           "popularity": 2,
-          "odds": 3.2,
-          "ev": 0.32778543011501443,
-          "marketGap": 1,
+          "odds": 6.4,
+          "ev": 0.6243509986569036,
+          "marketGap": -2,
           "source": "index",
           "indexRank": 4
         },
@@ -714,11 +667,11 @@
           "id": "2611300302",
           "number": 2,
           "name": "タイセイアドーレ",
-          "tmIndex": 69,
-          "popularity": 9,
-          "odds": 26.7,
-          "ev": 2.0303321361259306,
-          "marketGap": 4,
+          "tmIndex": 70,
+          "popularity": 6,
+          "odds": 20.7,
+          "ev": 1.6579750365407722,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 5
         }
@@ -729,32 +682,32 @@
           "id": "2611300305",
           "number": 5,
           "name": "アオイノリプー",
-          "tmIndex": 72,
-          "popularity": 7,
-          "odds": 23.3,
-          "ev": 2.3866876630249485,
-          "marketGap": 6,
+          "tmIndex": 73,
+          "popularity": 3,
+          "odds": 12.3,
+          "ev": 1.3215588093392825,
+          "marketGap": 2,
           "source": "leader-contender"
         },
         {
           "id": "2611300307",
           "number": 7,
           "name": "シャインフォード",
-          "tmIndex": 72,
-          "popularity": 3,
-          "odds": 13,
-          "ev": 1.331628309842246,
-          "marketGap": 2,
+          "tmIndex": 73,
+          "popularity": 5,
+          "odds": 16.2,
+          "ev": 1.7405896513249084,
+          "marketGap": 4,
           "source": "leader-contender"
         },
         {
           "id": "2611300308",
           "number": 8,
           "name": "サトノフルーク",
-          "tmIndex": 72,
+          "tmIndex": 73,
           "popularity": 1,
-          "odds": 2.4,
-          "ev": 0.24583907258626078,
+          "odds": 1.5,
+          "ev": 0.16116570845601005,
           "marketGap": 0,
           "source": "leader-contender"
         }
@@ -764,11 +717,11 @@
           "id": "2611300307",
           "number": 7,
           "name": "シャインフォード",
-          "tmIndex": 72,
-          "popularity": 3,
-          "odds": 13,
-          "ev": 1.331628309842246,
-          "marketGap": 2,
+          "tmIndex": 73,
+          "popularity": 5,
+          "odds": 16.2,
+          "ev": 1.7405896513249084,
+          "marketGap": 4,
           "source": "index2"
         },
         {
@@ -777,9 +730,9 @@
           "name": "ポッドコーディア",
           "tmIndex": 72,
           "popularity": 2,
-          "odds": 3.2,
-          "ev": 0.32778543011501443,
-          "marketGap": 1,
+          "odds": 6.4,
+          "ev": 0.6243509986569036,
+          "marketGap": -2,
           "source": "evidence",
           "selectionScore": 73.5,
           "selectionCoverage": 1,
@@ -792,14 +745,14 @@
         }
       ],
       "valueWatch": {
-        "id": "2611300302",
-        "number": 2,
-        "name": "タイセイアドーレ",
-        "tmIndex": 69,
+        "id": "2611300306",
+        "number": 6,
+        "name": "ヴィラン",
+        "tmIndex": 66,
         "popularity": 9,
-        "odds": 26.7,
-        "ev": 2.0303321361259306,
-        "marketGap": 4,
+        "odds": 29.4,
+        "ev": 1.5598263081668202,
+        "marketGap": 2,
         "source": "valueWatch"
       },
       "valuePending": false,
@@ -812,10 +765,10 @@
             5,
             7
           ],
-          "minOdds": 149.5,
-          "maxOdds": 149.5,
-          "popularity": 42,
-          "updatedAt": "2026-11-29T20:09",
+          "minOdds": 107.2,
+          "maxOdds": 107.2,
+          "popularity": 22,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -825,10 +778,10 @@
             5,
             10
           ],
-          "minOdds": 10.7,
-          "maxOdds": 12.9,
-          "popularity": 11,
-          "updatedAt": "2026-11-29T20:09",
+          "minOdds": 11.7,
+          "maxOdds": 14.6,
+          "popularity": 12,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -838,10 +791,10 @@
             5,
             7
           ],
-          "minOdds": 19,
-          "maxOdds": 21.2,
-          "popularity": 18,
-          "updatedAt": "2026-11-29T20:09",
+          "minOdds": 23.1,
+          "maxOdds": 26.2,
+          "popularity": 21,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -851,10 +804,10 @@
             5,
             10
           ],
-          "minOdds": 10.7,
-          "maxOdds": 12.9,
-          "popularity": 11,
-          "updatedAt": "2026-11-29T20:09",
+          "minOdds": 11.7,
+          "maxOdds": 14.6,
+          "popularity": 12,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -865,11 +818,11 @@
           "id": "2611300305",
           "number": 5,
           "name": "アオイノリプー",
-          "tmIndex": 72,
-          "popularity": 7,
-          "odds": 23.3,
-          "ev": 2.3866876630249485,
-          "marketGap": 6,
+          "tmIndex": 73,
+          "popularity": 3,
+          "odds": 12.3,
+          "ev": 1.3215588093392825,
+          "marketGap": 2,
           "source": "index1"
         },
         "opponents": [
@@ -877,11 +830,11 @@
             "id": "2611300307",
             "number": 7,
             "name": "シャインフォード",
-            "tmIndex": 72,
-            "popularity": 3,
-            "odds": 13,
-            "ev": 1.331628309842246,
-            "marketGap": 2,
+            "tmIndex": 73,
+            "popularity": 5,
+            "odds": 16.2,
+            "ev": 1.7405896513249084,
+            "marketGap": 4,
             "source": "index",
             "indexRank": 2
           },
@@ -889,10 +842,10 @@
             "id": "2611300308",
             "number": 8,
             "name": "サトノフルーク",
-            "tmIndex": 72,
+            "tmIndex": 73,
             "popularity": 1,
-            "odds": 2.4,
-            "ev": 0.24583907258626078,
+            "odds": 1.5,
+            "ev": 0.16116570845601005,
             "marketGap": 0,
             "source": "index",
             "indexRank": 3
@@ -903,22 +856,22 @@
             "name": "ポッドコーディア",
             "tmIndex": 72,
             "popularity": 2,
-            "odds": 3.2,
-            "ev": 0.32778543011501443,
-            "marketGap": 1,
+            "odds": 6.4,
+            "ev": 0.6243509986569036,
+            "marketGap": -2,
             "source": "index",
             "indexRank": 4
           }
         ],
         "valueHorse": {
-          "id": "2611300302",
-          "number": 2,
-          "name": "タイセイアドーレ",
-          "tmIndex": 69,
+          "id": "2611300306",
+          "number": 6,
+          "name": "ヴィラン",
+          "tmIndex": 66,
           "popularity": 9,
-          "odds": 26.7,
-          "ev": 2.0303321361259306,
-          "marketGap": 4,
+          "odds": 29.4,
+          "ev": 1.5598263081668202,
+          "marketGap": 2,
           "source": "valueWatch"
         },
         "tickets": [
@@ -950,8 +903,8 @@
           {
             "type": "trio",
             "numbers": [
-              2,
               5,
+              6,
               7
             ],
             "units": 1
@@ -968,8 +921,8 @@
           {
             "type": "trio",
             "numbers": [
-              2,
               5,
+              6,
               8
             ],
             "units": 1
@@ -977,8 +930,8 @@
           {
             "type": "trio",
             "numbers": [
-              2,
               5,
+              6,
               10
             ],
             "units": 1
@@ -989,15 +942,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 65,
+        "score": 65.6,
         "coverage": 1,
         "components": {
-          "axisIndex": 72,
+          "axisIndex": 73,
           "indexGap": 0,
           "gapStrength": 50,
-          "axisCore": 63.8,
+          "axisCore": 64.5,
           "conditionFit": 61.5,
-          "opponentDepth": 72.7
+          "opponentDepth": 73.2
         }
       }
     },
@@ -1020,10 +973,10 @@
         "id": "2611300402",
         "number": 2,
         "name": "ノーブルクライ",
-        "tmIndex": 73,
+        "tmIndex": 74,
         "popularity": 2,
-        "odds": 3.3,
-        "ev": 0.6632449257155478,
+        "odds": 3.1,
+        "ev": 0.6297729772096503,
         "marketGap": 1,
         "source": "index1"
       },
@@ -1032,10 +985,10 @@
           "id": "2611300407",
           "number": 7,
           "name": "サルヴァトーレ",
-          "tmIndex": 73,
+          "tmIndex": 74,
           "popularity": 1,
-          "odds": 2.5,
-          "ev": 0.5024582770572332,
+          "odds": 2.7,
+          "ev": 0.5485119478922761,
           "marketGap": 0,
           "source": "index",
           "indexRank": 2
@@ -1044,11 +997,11 @@
           "id": "2611300409",
           "number": 9,
           "name": "ダスク",
-          "tmIndex": 70,
-          "popularity": 5,
-          "odds": 14.5,
-          "ev": 2.1724723496251084,
-          "marketGap": 2,
+          "tmIndex": 71,
+          "popularity": 4,
+          "odds": 6.9,
+          "ev": 1.0491988876246308,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 3
         },
@@ -1057,10 +1010,10 @@
           "number": 3,
           "name": "ディアスポラ",
           "tmIndex": 66,
-          "popularity": 3,
-          "odds": 5.3,
-          "ev": 0.525997153214998,
-          "marketGap": -1,
+          "popularity": 5,
+          "odds": 12.5,
+          "ev": 1.1400341252610988,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 4
         },
@@ -1068,10 +1021,10 @@
           "id": "2611300404",
           "number": 4,
           "name": "パワーホール",
-          "tmIndex": 65,
-          "popularity": 4,
-          "odds": 6.8,
-          "ev": 0.6064603112767397,
+          "tmIndex": 66,
+          "popularity": 3,
+          "odds": 4.2,
+          "ev": 0.3830514660877292,
           "marketGap": -1,
           "source": "index",
           "indexRank": 5
@@ -1083,10 +1036,10 @@
           "id": "2611300402",
           "number": 2,
           "name": "ノーブルクライ",
-          "tmIndex": 73,
+          "tmIndex": 74,
           "popularity": 2,
-          "odds": 3.3,
-          "ev": 0.6632449257155478,
+          "odds": 3.1,
+          "ev": 0.6297729772096503,
           "marketGap": 1,
           "source": "leader-contender"
         },
@@ -1094,10 +1047,10 @@
           "id": "2611300407",
           "number": 7,
           "name": "サルヴァトーレ",
-          "tmIndex": 73,
+          "tmIndex": 74,
           "popularity": 1,
-          "odds": 2.5,
-          "ev": 0.5024582770572332,
+          "odds": 2.7,
+          "ev": 0.5485119478922761,
           "marketGap": 0,
           "source": "leader-contender"
         }
@@ -1107,10 +1060,10 @@
           "id": "2611300407",
           "number": 7,
           "name": "サルヴァトーレ",
-          "tmIndex": 73,
+          "tmIndex": 74,
           "popularity": 1,
-          "odds": 2.5,
-          "ev": 0.5024582770572332,
+          "odds": 2.7,
+          "ev": 0.5485119478922761,
           "marketGap": 0,
           "source": "index2"
         },
@@ -1118,16 +1071,16 @@
           "id": "2611300409",
           "number": 9,
           "name": "ダスク",
-          "tmIndex": 70,
-          "popularity": 5,
-          "odds": 14.5,
-          "ev": 2.1724723496251084,
-          "marketGap": 2,
+          "tmIndex": 71,
+          "popularity": 4,
+          "odds": 6.9,
+          "ev": 1.0491988876246308,
+          "marketGap": 1,
           "source": "evidence",
-          "selectionScore": 63.75,
+          "selectionScore": 64.25,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 63,
+            "ability": 65,
             "form": 60,
             "training": 60,
             "pace": 72
@@ -1145,10 +1098,10 @@
             2,
             7
           ],
-          "minOdds": 3,
-          "maxOdds": 3,
+          "minOdds": 2.4,
+          "maxOdds": 2.4,
           "popularity": 1,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -1158,10 +1111,10 @@
             2,
             9
           ],
-          "minOdds": 2.9,
-          "maxOdds": 3.9,
+          "minOdds": 2.8,
+          "maxOdds": 3.6,
           "popularity": 4,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1171,10 +1124,10 @@
             2,
             7
           ],
-          "minOdds": 1.4,
-          "maxOdds": 1.6,
+          "minOdds": 1.6,
+          "maxOdds": 1.9,
           "popularity": 1,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1184,10 +1137,10 @@
             2,
             9
           ],
-          "minOdds": 2.9,
-          "maxOdds": 3.9,
+          "minOdds": 2.8,
+          "maxOdds": 3.6,
           "popularity": 4,
-          "updatedAt": "2026-11-29T20:09",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -1198,10 +1151,10 @@
           "id": "2611300402",
           "number": 2,
           "name": "ノーブルクライ",
-          "tmIndex": 73,
+          "tmIndex": 74,
           "popularity": 2,
-          "odds": 3.3,
-          "ev": 0.6632449257155478,
+          "odds": 3.1,
+          "ev": 0.6297729772096503,
           "marketGap": 1,
           "source": "index1"
         },
@@ -1210,10 +1163,10 @@
             "id": "2611300407",
             "number": 7,
             "name": "サルヴァトーレ",
-            "tmIndex": 73,
+            "tmIndex": 74,
             "popularity": 1,
-            "odds": 2.5,
-            "ev": 0.5024582770572332,
+            "odds": 2.7,
+            "ev": 0.5485119478922761,
             "marketGap": 0,
             "source": "index",
             "indexRank": 2
@@ -1222,11 +1175,11 @@
             "id": "2611300409",
             "number": 9,
             "name": "ダスク",
-            "tmIndex": 70,
-            "popularity": 5,
-            "odds": 14.5,
-            "ev": 2.1724723496251084,
-            "marketGap": 2,
+            "tmIndex": 71,
+            "popularity": 4,
+            "odds": 6.9,
+            "ev": 1.0491988876246308,
+            "marketGap": 1,
             "source": "index",
             "indexRank": 3
           }
@@ -1255,15 +1208,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 65.7,
+        "score": 66.4,
         "coverage": 1,
         "components": {
-          "axisIndex": 73,
+          "axisIndex": 74,
           "indexGap": 0,
           "gapStrength": 50,
-          "axisCore": 64.3,
+          "axisCore": 65.3,
           "conditionFit": 70,
-          "opponentDepth": 68.8
+          "opponentDepth": 69.6
         }
       }
     },
@@ -1289,10 +1242,10 @@
           "number": 2,
           "name": "ブルーマーブル",
           "tmIndex": 65,
-          "popularity": 8,
-          "odds": 17.7,
-          "ev": 1.0411764705882356,
-          "marketGap": 7,
+          "popularity": 5,
+          "odds": 13.3,
+          "ev": 0.7823529411764709,
+          "marketGap": 4,
           "source": "index",
           "indexRank": 2
         },
@@ -1302,8 +1255,8 @@
           "name": "リテラルヴァース",
           "tmIndex": 65,
           "popularity": 6,
-          "odds": 14.8,
-          "ev": 0.870588235294118,
+          "odds": 15.8,
+          "ev": 0.9294117647058827,
           "marketGap": 5,
           "source": "index",
           "indexRank": 3
@@ -1313,10 +1266,10 @@
           "number": 4,
           "name": "モズプルスウルトラ",
           "tmIndex": 65,
-          "popularity": 11,
-          "odds": 31.7,
-          "ev": 1.8647058823529419,
-          "marketGap": 10,
+          "popularity": 7,
+          "odds": 17.5,
+          "ev": 1.0294117647058827,
+          "marketGap": 6,
           "source": "index",
           "indexRank": 4
         },
@@ -1325,10 +1278,10 @@
           "number": 5,
           "name": "マイネルオレオル",
           "tmIndex": 65,
-          "popularity": 10,
-          "odds": 27.8,
-          "ev": 1.6352941176470595,
-          "marketGap": 9,
+          "popularity": 13,
+          "odds": 48.2,
+          "ev": 2.83529411764706,
+          "marketGap": 12,
           "source": "index",
           "indexRank": 5
         }
@@ -1340,10 +1293,10 @@
           "number": 1,
           "name": "ピクニックデー",
           "tmIndex": 65,
-          "popularity": 5,
-          "odds": 14.3,
-          "ev": 0.8411764705882356,
-          "marketGap": 4,
+          "popularity": 9,
+          "odds": 21.8,
+          "ev": 1.2823529411764711,
+          "marketGap": 8,
           "source": "leader-contender"
         },
         {
@@ -1351,10 +1304,10 @@
           "number": 2,
           "name": "ブルーマーブル",
           "tmIndex": 65,
-          "popularity": 8,
-          "odds": 17.7,
-          "ev": 1.0411764705882356,
-          "marketGap": 7,
+          "popularity": 5,
+          "odds": 13.3,
+          "ev": 0.7823529411764709,
+          "marketGap": 4,
           "source": "leader-contender"
         },
         {
@@ -1363,22 +1316,22 @@
           "name": "リテラルヴァース",
           "tmIndex": 65,
           "popularity": 6,
-          "odds": 14.8,
-          "ev": 0.870588235294118,
+          "odds": 15.8,
+          "ev": 0.9294117647058827,
           "marketGap": 5,
           "source": "leader-contender"
         }
       ],
       "opponents": [],
       "valueWatch": {
-        "id": "2611300511",
-        "number": 11,
-        "name": "ニジイロバタフライ",
+        "id": "2611300505",
+        "number": 5,
+        "name": "マイネルオレオル",
         "tmIndex": 65,
-        "popularity": 14,
-        "odds": 41.3,
-        "ev": 2.429411764705883,
-        "marketGap": 13,
+        "popularity": 13,
+        "odds": 48.2,
+        "ev": 2.83529411764706,
+        "marketGap": 12,
         "source": "valueWatch"
       },
       "valuePending": true,
@@ -1433,10 +1386,10 @@
         "number": 3,
         "name": "キタノメアリー",
         "tmIndex": 67,
-        "popularity": 11,
-        "odds": 73.3,
-        "ev": 7.970429455403303,
-        "marketGap": 10,
+        "popularity": 10,
+        "odds": 42,
+        "ev": 4.566958214555781,
+        "marketGap": 9,
         "source": "index1"
       },
       "battleCandidates": [
@@ -1445,10 +1398,10 @@
           "number": 4,
           "name": "ウォークライ",
           "tmIndex": 67,
-          "popularity": 10,
-          "odds": 41.2,
-          "ev": 4.4799685342785285,
-          "marketGap": 9,
+          "popularity": 11,
+          "odds": 64.5,
+          "ev": 7.0135429723535205,
+          "marketGap": 10,
           "source": "index",
           "indexRank": 2
         },
@@ -1457,10 +1410,10 @@
           "number": 2,
           "name": "ホウオウテンノージ",
           "tmIndex": 65,
-          "popularity": 2,
-          "odds": 5.2,
-          "ev": 0.45735240678694716,
-          "marketGap": -1,
+          "popularity": 4,
+          "odds": 7.4,
+          "ev": 0.6508476558121941,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 3
         },
@@ -1469,10 +1422,10 @@
           "number": 5,
           "name": "キャンディデイト",
           "tmIndex": 65,
-          "popularity": 3,
-          "odds": 5.8,
-          "ev": 0.5101238383392872,
-          "marketGap": 0,
+          "popularity": 2,
+          "odds": 4.5,
+          "ev": 0.3957857366425504,
+          "marketGap": -1,
           "source": "index",
           "indexRank": 4
         },
@@ -1482,8 +1435,8 @@
           "name": "ノエルドネージュ",
           "tmIndex": 65,
           "popularity": 5,
-          "odds": 10.4,
-          "ev": 0.9147048135738943,
+          "odds": 9.3,
+          "ev": 0.8179571890612709,
           "marketGap": 2,
           "source": "index",
           "indexRank": 5
@@ -1496,10 +1449,10 @@
           "number": 3,
           "name": "キタノメアリー",
           "tmIndex": 67,
-          "popularity": 11,
-          "odds": 73.3,
-          "ev": 7.970429455403303,
-          "marketGap": 10,
+          "popularity": 10,
+          "odds": 42,
+          "ev": 4.566958214555781,
+          "marketGap": 9,
           "source": "leader-contender"
         },
         {
@@ -1507,10 +1460,10 @@
           "number": 4,
           "name": "ウォークライ",
           "tmIndex": 67,
-          "popularity": 10,
-          "odds": 41.2,
-          "ev": 4.4799685342785285,
-          "marketGap": 9,
+          "popularity": 11,
+          "odds": 64.5,
+          "ev": 7.0135429723535205,
+          "marketGap": 10,
           "source": "leader-contender"
         },
         {
@@ -1518,10 +1471,10 @@
           "number": 2,
           "name": "ホウオウテンノージ",
           "tmIndex": 65,
-          "popularity": 2,
-          "odds": 5.2,
-          "ev": 0.45735240678694716,
-          "marketGap": -1,
+          "popularity": 4,
+          "odds": 7.4,
+          "ev": 0.6508476558121941,
+          "marketGap": 1,
           "source": "leader-contender"
         }
       ],
@@ -1531,10 +1484,10 @@
           "number": 4,
           "name": "ウォークライ",
           "tmIndex": 67,
-          "popularity": 10,
-          "odds": 41.2,
-          "ev": 4.4799685342785285,
-          "marketGap": 9,
+          "popularity": 11,
+          "odds": 64.5,
+          "ev": 7.0135429723535205,
+          "marketGap": 10,
           "source": "index2"
         },
         {
@@ -1542,10 +1495,10 @@
           "number": 2,
           "name": "ホウオウテンノージ",
           "tmIndex": 65,
-          "popularity": 2,
-          "odds": 5.2,
-          "ev": 0.45735240678694716,
-          "marketGap": -1,
+          "popularity": 4,
+          "odds": 7.4,
+          "ev": 0.6508476558121941,
+          "marketGap": 1,
           "source": "evidence",
           "selectionScore": 57,
           "selectionCoverage": 1,
@@ -1558,14 +1511,14 @@
         }
       ],
       "valueWatch": {
-        "id": "2611300611",
-        "number": 11,
-        "name": "オフピステ",
+        "id": "2611300608",
+        "number": 8,
+        "name": "ミツカネブレイブ",
         "tmIndex": 65,
-        "popularity": 9,
-        "odds": 30,
-        "ev": 2.638571577617003,
-        "marketGap": 6,
+        "popularity": 8,
+        "odds": 27,
+        "ev": 2.3747144198553025,
+        "marketGap": 5,
         "source": "valueWatch"
       },
       "valuePending": false,
@@ -1578,10 +1531,10 @@
             3,
             4
           ],
-          "minOdds": 365.5,
-          "maxOdds": 365.5,
-          "popularity": 48,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 650.6,
+          "maxOdds": 650.6,
+          "popularity": 55,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -1591,10 +1544,10 @@
             2,
             3
           ],
-          "minOdds": 53,
-          "maxOdds": 57.5,
-          "popularity": 44,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 52.1,
+          "maxOdds": 55.4,
+          "popularity": 42,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1604,10 +1557,10 @@
             3,
             4
           ],
-          "minOdds": 279.2,
-          "maxOdds": 286.2,
-          "popularity": 55,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 73.7,
+          "maxOdds": 74.7,
+          "popularity": 52,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1617,10 +1570,10 @@
             2,
             3
           ],
-          "minOdds": 53,
-          "maxOdds": 57.5,
-          "popularity": 44,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 52.1,
+          "maxOdds": 55.4,
+          "popularity": 42,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -1632,10 +1585,10 @@
           "number": 3,
           "name": "キタノメアリー",
           "tmIndex": 67,
-          "popularity": 11,
-          "odds": 73.3,
-          "ev": 7.970429455403303,
-          "marketGap": 10,
+          "popularity": 10,
+          "odds": 42,
+          "ev": 4.566958214555781,
+          "marketGap": 9,
           "source": "index1"
         },
         "opponents": [],
@@ -1685,11 +1638,11 @@
         "id": "2611300708",
         "number": 8,
         "name": "コパノエイダン",
-        "tmIndex": 74,
-        "popularity": 10,
-        "odds": 20.4,
-        "ev": 1.990078406144766,
-        "marketGap": 9,
+        "tmIndex": 75,
+        "popularity": 8,
+        "odds": 16.3,
+        "ev": 1.5982548456030528,
+        "marketGap": 7,
         "source": "index1"
       },
       "battleCandidates": [
@@ -1697,11 +1650,11 @@
           "id": "2611300711",
           "number": 11,
           "name": "スターエンブレム",
-          "tmIndex": 71,
-          "popularity": 1,
-          "odds": 3.9,
-          "ev": 0.2847678981915056,
-          "marketGap": -1,
+          "tmIndex": 72,
+          "popularity": 3,
+          "odds": 7.1,
+          "ev": 0.5231369612900723,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 2
         },
@@ -1709,11 +1662,11 @@
           "id": "2611300715",
           "number": 15,
           "name": "サトノフェンサー",
-          "tmIndex": 71,
-          "popularity": 15,
-          "odds": 47.7,
-          "ev": 3.482930447111492,
-          "marketGap": 13,
+          "tmIndex": 72,
+          "popularity": 11,
+          "odds": 26,
+          "ev": 1.915712815991814,
+          "marketGap": 9,
           "source": "index",
           "indexRank": 3
         },
@@ -1721,10 +1674,10 @@
           "id": "2611300705",
           "number": 5,
           "name": "ピースサイン",
-          "tmIndex": 70,
+          "tmIndex": 71,
           "popularity": 6,
-          "odds": 11.4,
-          "ev": 0.7537183924883772,
+          "odds": 9.4,
+          "ev": 0.6280090124865626,
           "marketGap": 2,
           "source": "index",
           "indexRank": 4
@@ -1733,11 +1686,11 @@
           "id": "2611300714",
           "number": 14,
           "name": "ステラデルークス",
-          "tmIndex": 70,
-          "popularity": 8,
-          "odds": 15.7,
-          "ev": 1.038015680883116,
-          "marketGap": 4,
+          "tmIndex": 71,
+          "popularity": 2,
+          "odds": 5.3,
+          "ev": 0.35409018789135976,
+          "marketGap": -2,
           "source": "index",
           "indexRank": 5
         }
@@ -1748,11 +1701,11 @@
           "id": "2611300708",
           "number": 8,
           "name": "コパノエイダン",
-          "tmIndex": 74,
-          "popularity": 10,
-          "odds": 20.4,
-          "ev": 1.990078406144766,
-          "marketGap": 9,
+          "tmIndex": 75,
+          "popularity": 8,
+          "odds": 16.3,
+          "ev": 1.5982548456030528,
+          "marketGap": 7,
           "source": "leader-contender"
         }
       ],
@@ -1761,27 +1714,27 @@
           "id": "2611300711",
           "number": 11,
           "name": "スターエンブレム",
-          "tmIndex": 71,
-          "popularity": 1,
-          "odds": 3.9,
-          "ev": 0.2847678981915056,
-          "marketGap": -1,
+          "tmIndex": 72,
+          "popularity": 3,
+          "odds": 7.1,
+          "ev": 0.5231369612900723,
+          "marketGap": 1,
           "source": "index2"
         },
         {
           "id": "2611300705",
           "number": 5,
           "name": "ピースサイン",
-          "tmIndex": 70,
+          "tmIndex": 71,
           "popularity": 6,
-          "odds": 11.4,
-          "ev": 0.7537183924883772,
+          "odds": 9.4,
+          "ev": 0.6280090124865626,
           "marketGap": 2,
           "source": "evidence",
-          "selectionScore": 63.75,
+          "selectionScore": 64.5,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 61,
+            "ability": 64,
             "form": 51,
             "training": 68,
             "pace": 75
@@ -1792,10 +1745,10 @@
         "id": "2611300713",
         "number": 13,
         "name": "カルネヴァーレ",
-        "tmIndex": 69,
+        "tmIndex": 70,
         "popularity": 13,
-        "odds": 39,
-        "ev": 2.3314506328703426,
+        "odds": 28.2,
+        "ev": 1.7059447830155439,
         "marketGap": 7,
         "source": "valueWatch"
       },
@@ -1809,10 +1762,10 @@
             8,
             11
           ],
-          "minOdds": 45.9,
-          "maxOdds": 45.9,
-          "popularity": 19,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 51,
+          "maxOdds": 51,
+          "popularity": 21,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -1822,10 +1775,10 @@
             5,
             8
           ],
-          "minOdds": 38.7,
-          "maxOdds": 40.2,
-          "popularity": 54,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 11.6,
+          "maxOdds": 12.2,
+          "popularity": 11,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1835,10 +1788,10 @@
             8,
             11
           ],
-          "minOdds": 14.3,
-          "maxOdds": 14.9,
-          "popularity": 16,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 13.6,
+          "maxOdds": 14.4,
+          "popularity": 15,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -1848,10 +1801,10 @@
             5,
             8
           ],
-          "minOdds": 38.7,
-          "maxOdds": 40.2,
-          "popularity": 54,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 11.6,
+          "maxOdds": 12.2,
+          "popularity": 11,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -1862,11 +1815,11 @@
           "id": "2611300708",
           "number": 8,
           "name": "コパノエイダン",
-          "tmIndex": 74,
-          "popularity": 10,
-          "odds": 20.4,
-          "ev": 1.990078406144766,
-          "marketGap": 9,
+          "tmIndex": 75,
+          "popularity": 8,
+          "odds": 16.3,
+          "ev": 1.5982548456030528,
+          "marketGap": 7,
           "source": "index1"
         },
         "opponents": [
@@ -1874,11 +1827,11 @@
             "id": "2611300711",
             "number": 11,
             "name": "スターエンブレム",
-            "tmIndex": 71,
-            "popularity": 1,
-            "odds": 3.9,
-            "ev": 0.2847678981915056,
-            "marketGap": -1,
+            "tmIndex": 72,
+            "popularity": 3,
+            "odds": 7.1,
+            "ev": 0.5231369612900723,
+            "marketGap": 1,
             "source": "index",
             "indexRank": 2
           },
@@ -1886,11 +1839,11 @@
             "id": "2611300715",
             "number": 15,
             "name": "サトノフェンサー",
-            "tmIndex": 71,
-            "popularity": 15,
-            "odds": 47.7,
-            "ev": 3.482930447111492,
-            "marketGap": 13,
+            "tmIndex": 72,
+            "popularity": 11,
+            "odds": 26,
+            "ev": 1.915712815991814,
+            "marketGap": 9,
             "source": "index",
             "indexRank": 3
           },
@@ -1898,10 +1851,10 @@
             "id": "2611300705",
             "number": 5,
             "name": "ピースサイン",
-            "tmIndex": 70,
+            "tmIndex": 71,
             "popularity": 6,
-            "odds": 11.4,
-            "ev": 0.7537183924883772,
+            "odds": 9.4,
+            "ev": 0.6280090124865626,
             "marketGap": 2,
             "source": "index",
             "indexRank": 4
@@ -1911,10 +1864,10 @@
           "id": "2611300713",
           "number": 13,
           "name": "カルネヴァーレ",
-          "tmIndex": 69,
+          "tmIndex": 70,
           "popularity": 13,
-          "odds": 39,
-          "ev": 2.3314506328703426,
+          "odds": 28.2,
+          "ev": 1.7059447830155439,
           "marketGap": 7,
           "source": "valueWatch"
         },
@@ -1986,15 +1939,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 69.3,
+        "score": 70.1,
         "coverage": 1,
         "components": {
-          "axisIndex": 74,
+          "axisIndex": 75,
           "indexGap": 3,
           "gapStrength": 68,
-          "axisCore": 63.7,
+          "axisCore": 65,
           "conditionFit": 69.5,
-          "opponentDepth": 67.7
+          "opponentDepth": 68.6
         }
       }
     },
@@ -2017,11 +1970,11 @@
         "id": "2611300814",
         "number": 14,
         "name": "スーパーガール",
-        "tmIndex": 77,
-        "popularity": 5,
-        "odds": 12.4,
-        "ev": 1.3274743220342011,
-        "marketGap": 4,
+        "tmIndex": 78,
+        "popularity": 7,
+        "odds": 15.9,
+        "ev": 1.73223983948674,
+        "marketGap": 6,
         "source": "index1"
       },
       "battleCandidates": [
@@ -2029,10 +1982,10 @@
           "id": "2611300811",
           "number": 11,
           "name": "レイズレガシー",
-          "tmIndex": 75,
+          "tmIndex": 76,
           "popularity": 3,
-          "odds": 6.1,
-          "ev": 0.5431603336875516,
+          "odds": 10.7,
+          "ev": 0.9719134744170388,
           "marketGap": 1,
           "source": "index",
           "indexRank": 2
@@ -2041,35 +1994,35 @@
           "id": "2611300816",
           "number": 16,
           "name": "モノポリオ",
-          "tmIndex": 74,
+          "tmIndex": 75,
           "popularity": 1,
-          "odds": 2.7,
-          "ev": 0.21885434334991363,
+          "odds": 1.8,
+          "ev": 0.14902187669029318,
           "marketGap": -2,
           "source": "index",
           "indexRank": 3
         },
         {
-          "id": "2611300803",
-          "number": 3,
-          "name": "ゲームカレンダー",
-          "tmIndex": 73,
-          "popularity": 4,
-          "odds": 9.3,
-          "ev": 0.6853498737327586,
-          "marketGap": 0,
+          "id": "2611300808",
+          "number": 8,
+          "name": "コンヴァージョン",
+          "tmIndex": 74,
+          "popularity": 11,
+          "odds": 29.9,
+          "ev": 2.2534187619590944,
+          "marketGap": 7,
           "source": "index",
           "indexRank": 4
         },
         {
-          "id": "2611300808",
-          "number": 8,
-          "name": "コンヴァージョン",
+          "id": "2611300801",
+          "number": 1,
+          "name": "ノボリフジ",
           "tmIndex": 73,
-          "popularity": 13,
-          "odds": 51.3,
-          "ev": 3.780478335751668,
-          "marketGap": 9,
+          "popularity": 6,
+          "odds": 15,
+          "ev": 1.027779519767154,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 5
         }
@@ -2080,21 +2033,21 @@
           "id": "2611300814",
           "number": 14,
           "name": "スーパーガール",
-          "tmIndex": 77,
-          "popularity": 5,
-          "odds": 12.4,
-          "ev": 1.3274743220342011,
-          "marketGap": 4,
+          "tmIndex": 78,
+          "popularity": 7,
+          "odds": 15.9,
+          "ev": 1.73223983948674,
+          "marketGap": 6,
           "source": "leader-contender"
         },
         {
           "id": "2611300811",
           "number": 11,
           "name": "レイズレガシー",
-          "tmIndex": 75,
+          "tmIndex": 76,
           "popularity": 3,
-          "odds": 6.1,
-          "ev": 0.5431603336875516,
+          "odds": 10.7,
+          "ev": 0.9719134744170388,
           "marketGap": 1,
           "source": "leader-contender"
         }
@@ -2104,10 +2057,10 @@
           "id": "2611300811",
           "number": 11,
           "name": "レイズレガシー",
-          "tmIndex": 75,
+          "tmIndex": 76,
           "popularity": 3,
-          "odds": 6.1,
-          "ev": 0.5431603336875516,
+          "odds": 10.7,
+          "ev": 0.9719134744170388,
           "marketGap": 1,
           "source": "index2"
         },
@@ -2115,16 +2068,16 @@
           "id": "2611300816",
           "number": 16,
           "name": "モノポリオ",
-          "tmIndex": 74,
+          "tmIndex": 75,
           "popularity": 1,
-          "odds": 2.7,
-          "ev": 0.21885434334991363,
+          "odds": 1.8,
+          "ev": 0.14902187669029318,
           "marketGap": -2,
           "source": "evidence",
-          "selectionScore": 67.75,
+          "selectionScore": 68.75,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 68,
+            "ability": 72,
             "form": 64,
             "training": 66,
             "pace": 73
@@ -2136,10 +2089,10 @@
         "number": 12,
         "name": "キイチムーブメント",
         "tmIndex": 72,
-        "popularity": 11,
-        "odds": 35.3,
-        "ev": 2.3619546135104543,
-        "marketGap": 5,
+        "popularity": 13,
+        "odds": 44.2,
+        "ev": 2.7497830073591536,
+        "marketGap": 6,
         "source": "valueWatch"
       },
       "valuePending": false,
@@ -2152,10 +2105,10 @@
             11,
             14
           ],
-          "minOdds": 75.2,
-          "maxOdds": 75.2,
-          "popularity": 22,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 52.1,
+          "maxOdds": 52.1,
+          "popularity": 15,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -2165,10 +2118,10 @@
             14,
             16
           ],
-          "minOdds": 4.8,
-          "maxOdds": 5.4,
+          "minOdds": 4.3,
+          "maxOdds": 4.7,
           "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -2178,10 +2131,10 @@
             11,
             14
           ],
-          "minOdds": 23.2,
-          "maxOdds": 26.1,
-          "popularity": 28,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 14.5,
+          "maxOdds": 16.5,
+          "popularity": 14,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -2191,10 +2144,10 @@
             14,
             16
           ],
-          "minOdds": 4.8,
-          "maxOdds": 5.4,
+          "minOdds": 4.3,
+          "maxOdds": 4.7,
           "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -2205,11 +2158,11 @@
           "id": "2611300814",
           "number": 14,
           "name": "スーパーガール",
-          "tmIndex": 77,
-          "popularity": 5,
-          "odds": 12.4,
-          "ev": 1.3274743220342011,
-          "marketGap": 4,
+          "tmIndex": 78,
+          "popularity": 7,
+          "odds": 15.9,
+          "ev": 1.73223983948674,
+          "marketGap": 6,
           "source": "index1"
         },
         "opponents": [
@@ -2217,10 +2170,10 @@
             "id": "2611300811",
             "number": 11,
             "name": "レイズレガシー",
-            "tmIndex": 75,
+            "tmIndex": 76,
             "popularity": 3,
-            "odds": 6.1,
-            "ev": 0.5431603336875516,
+            "odds": 10.7,
+            "ev": 0.9719134744170388,
             "marketGap": 1,
             "source": "index",
             "indexRank": 2
@@ -2229,23 +2182,23 @@
             "id": "2611300816",
             "number": 16,
             "name": "モノポリオ",
-            "tmIndex": 74,
+            "tmIndex": 75,
             "popularity": 1,
-            "odds": 2.7,
-            "ev": 0.21885434334991363,
+            "odds": 1.8,
+            "ev": 0.14902187669029318,
             "marketGap": -2,
             "source": "index",
             "indexRank": 3
           },
           {
-            "id": "2611300803",
-            "number": 3,
-            "name": "ゲームカレンダー",
-            "tmIndex": 73,
-            "popularity": 4,
-            "odds": 9.3,
-            "ev": 0.6853498737327586,
-            "marketGap": 0,
+            "id": "2611300808",
+            "number": 8,
+            "name": "コンヴァージョン",
+            "tmIndex": 74,
+            "popularity": 11,
+            "odds": 29.9,
+            "ev": 2.2534187619590944,
+            "marketGap": 7,
             "source": "index",
             "indexRank": 4
           }
@@ -2255,10 +2208,10 @@
           "number": 12,
           "name": "キイチムーブメント",
           "tmIndex": 72,
-          "popularity": 11,
-          "odds": 35.3,
-          "ev": 2.3619546135104543,
-          "marketGap": 5,
+          "popularity": 13,
+          "odds": 44.2,
+          "ev": 2.7497830073591536,
+          "marketGap": 6,
           "source": "valueWatch"
         },
         "tickets": [
@@ -2281,7 +2234,7 @@
           {
             "type": "trio",
             "numbers": [
-              3,
+              8,
               11,
               14
             ],
@@ -2299,7 +2252,7 @@
           {
             "type": "trio",
             "numbers": [
-              3,
+              8,
               14,
               16
             ],
@@ -2317,7 +2270,7 @@
           {
             "type": "trio",
             "numbers": [
-              3,
+              8,
               12,
               14
             ],
@@ -2329,15 +2282,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 70.8,
+        "score": 71.5,
         "coverage": 1,
         "components": {
-          "axisIndex": 77,
+          "axisIndex": 78,
           "indexGap": 2,
           "gapStrength": 62,
-          "axisCore": 66.5,
+          "axisCore": 67.6,
           "conditionFit": 73.5,
-          "opponentDepth": 71.7
+          "opponentDepth": 72.7
         }
       }
     },
@@ -2360,11 +2313,11 @@
         "id": "2611300912",
         "number": 12,
         "name": "トルタパスカリーナ",
-        "tmIndex": 77,
-        "popularity": 9,
-        "odds": 32.5,
-        "ev": 3.5122866963962105,
-        "marketGap": 8,
+        "tmIndex": 79,
+        "popularity": 4,
+        "odds": 9,
+        "ev": 1.0621721300625018,
+        "marketGap": 3,
         "source": "index1"
       },
       "battleCandidates": [
@@ -2374,82 +2327,60 @@
           "name": "ベルウッドディープ",
           "tmIndex": 76,
           "popularity": 1,
-          "odds": 2.6,
-          "ev": 0.2564129855702019,
+          "odds": 3.3,
+          "ev": 0.2970105249086557,
           "marketGap": -1,
           "source": "index",
           "indexRank": 2
         },
         {
-          "id": "2611300910",
-          "number": 10,
-          "name": "ステラトップガン",
-          "tmIndex": 75,
-          "popularity": 8,
-          "odds": 21.9,
-          "ev": 1.968541070572208,
+          "id": "2611300905",
+          "number": 5,
+          "name": "イデアブチャラティ",
+          "tmIndex": 76,
+          "popularity": 7,
+          "odds": 12.6,
+          "ev": 1.1340401860148672,
           "marketGap": 5,
           "source": "index",
           "indexRank": 3
         },
         {
-          "id": "2611300904",
-          "number": 4,
-          "name": "ハンサム",
-          "tmIndex": 74,
+          "id": "2611300910",
+          "number": 10,
+          "name": "ステラトップガン",
+          "tmIndex": 76,
           "popularity": 10,
-          "odds": 48.3,
-          "ev": 3.9522161672776037,
-          "marketGap": 6,
+          "odds": 22.9,
+          "ev": 2.061073036487338,
+          "marketGap": 8,
           "source": "index",
           "indexRank": 4
         },
         {
-          "id": "2611300905",
-          "number": 5,
-          "name": "イデアブチャラティ",
-          "tmIndex": 74,
-          "popularity": 5,
-          "odds": 13.2,
-          "ev": 1.0801087662125128,
-          "marketGap": 1,
+          "id": "2611300904",
+          "number": 4,
+          "name": "ハンサム",
+          "tmIndex": 75,
+          "popularity": 11,
+          "odds": 42.1,
+          "ev": 3.4536131800063576,
+          "marketGap": 6,
           "source": "index",
           "indexRank": 5
         }
       ],
-      "leaderStatus": "contested",
+      "leaderStatus": "clear",
       "leaderContenders": [
         {
           "id": "2611300912",
           "number": 12,
           "name": "トルタパスカリーナ",
-          "tmIndex": 77,
-          "popularity": 9,
-          "odds": 32.5,
-          "ev": 3.5122866963962105,
-          "marketGap": 8,
-          "source": "leader-contender"
-        },
-        {
-          "id": "2611300902",
-          "number": 2,
-          "name": "ベルウッドディープ",
-          "tmIndex": 76,
-          "popularity": 1,
-          "odds": 2.6,
-          "ev": 0.2564129855702019,
-          "marketGap": -1,
-          "source": "leader-contender"
-        },
-        {
-          "id": "2611300910",
-          "number": 10,
-          "name": "ステラトップガン",
-          "tmIndex": 75,
-          "popularity": 8,
-          "odds": 21.9,
-          "ev": 1.968541070572208,
-          "marketGap": 5,
+          "tmIndex": 79,
+          "popularity": 4,
+          "odds": 9,
+          "ev": 1.0621721300625018,
+          "marketGap": 3,
           "source": "leader-contender"
         }
       ],
@@ -2460,8 +2391,8 @@
           "name": "ベルウッドディープ",
           "tmIndex": 76,
           "popularity": 1,
-          "odds": 2.6,
-          "ev": 0.2564129855702019,
+          "odds": 3.3,
+          "ev": 0.2970105249086557,
           "marketGap": -1,
           "source": "index2"
         },
@@ -2469,16 +2400,16 @@
           "id": "2611300905",
           "number": 5,
           "name": "イデアブチャラティ",
-          "tmIndex": 74,
-          "popularity": 5,
-          "odds": 13.2,
-          "ev": 1.0801087662125128,
-          "marketGap": 1,
+          "tmIndex": 76,
+          "popularity": 7,
+          "odds": 12.6,
+          "ev": 1.1340401860148672,
+          "marketGap": 5,
           "source": "evidence",
-          "selectionScore": 75.75,
+          "selectionScore": 77.75,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 74,
+            "ability": 82,
             "form": 90,
             "training": 67,
             "pace": 72
@@ -2488,7 +2419,7 @@
       "valueWatch": null,
       "valuePending": false,
       "topConfidence": "mid",
-      "indexGap": 1,
+      "indexGap": 3,
       "ticketOdds": {
         "quinella": {
           "type": "quinella",
@@ -2496,10 +2427,10 @@
             2,
             12
           ],
-          "minOdds": 13.6,
-          "maxOdds": 13.6,
-          "popularity": 4,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 11.8,
+          "maxOdds": 11.8,
+          "popularity": 2,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -2509,10 +2440,10 @@
             5,
             12
           ],
-          "minOdds": 24.2,
-          "maxOdds": 26,
-          "popularity": 29,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 12.5,
+          "maxOdds": 13.7,
+          "popularity": 18,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -2522,10 +2453,10 @@
             2,
             12
           ],
-          "minOdds": 4.7,
-          "maxOdds": 5.2,
+          "minOdds": 4.9,
+          "maxOdds": 5.4,
           "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -2535,10 +2466,10 @@
             5,
             12
           ],
-          "minOdds": 24.2,
-          "maxOdds": 26,
-          "popularity": 29,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 12.5,
+          "maxOdds": 13.7,
+          "popularity": 18,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -2549,11 +2480,11 @@
           "id": "2611300912",
           "number": 12,
           "name": "トルタパスカリーナ",
-          "tmIndex": 77,
-          "popularity": 9,
-          "odds": 32.5,
-          "ev": 3.5122866963962105,
-          "marketGap": 8,
+          "tmIndex": 79,
+          "popularity": 4,
+          "odds": 9,
+          "ev": 1.0621721300625018,
+          "marketGap": 3,
           "source": "index1"
         },
         "opponents": [
@@ -2563,33 +2494,33 @@
             "name": "ベルウッドディープ",
             "tmIndex": 76,
             "popularity": 1,
-            "odds": 2.6,
-            "ev": 0.2564129855702019,
+            "odds": 3.3,
+            "ev": 0.2970105249086557,
             "marketGap": -1,
             "source": "index",
             "indexRank": 2
           },
           {
-            "id": "2611300910",
-            "number": 10,
-            "name": "ステラトップガン",
-            "tmIndex": 75,
-            "popularity": 8,
-            "odds": 21.9,
-            "ev": 1.968541070572208,
+            "id": "2611300905",
+            "number": 5,
+            "name": "イデアブチャラティ",
+            "tmIndex": 76,
+            "popularity": 7,
+            "odds": 12.6,
+            "ev": 1.1340401860148672,
             "marketGap": 5,
             "source": "index",
             "indexRank": 3
           },
           {
-            "id": "2611300904",
-            "number": 4,
-            "name": "ハンサム",
-            "tmIndex": 74,
+            "id": "2611300910",
+            "number": 10,
+            "name": "ステラトップガン",
+            "tmIndex": 76,
             "popularity": 10,
-            "odds": 48.3,
-            "ev": 3.9522161672776037,
-            "marketGap": 6,
+            "odds": 22.9,
+            "ev": 2.061073036487338,
+            "marketGap": 8,
             "source": "index",
             "indexRank": 4
           }
@@ -2607,7 +2538,7 @@
             "type": "trio",
             "numbers": [
               2,
-              10,
+              5,
               12
             ],
             "units": 1
@@ -2616,7 +2547,7 @@
             "type": "trio",
             "numbers": [
               2,
-              4,
+              10,
               12
             ],
             "units": 1
@@ -2624,7 +2555,7 @@
           {
             "type": "trio",
             "numbers": [
-              4,
+              5,
               10,
               12
             ],
@@ -2636,15 +2567,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 71.3,
+        "score": 75,
         "coverage": 1,
         "components": {
-          "axisIndex": 77,
-          "indexGap": 1,
-          "gapStrength": 56,
-          "axisCore": 74.3,
+          "axisIndex": 79,
+          "indexGap": 3,
+          "gapStrength": 68,
+          "axisCore": 76.4,
           "conditionFit": 69.5,
-          "opponentDepth": 75.9
+          "opponentDepth": 76.8
         }
       }
     },
@@ -2667,11 +2598,11 @@
         "id": "2611301014",
         "number": 14,
         "name": "ハクシンブライアン",
-        "tmIndex": 79,
-        "popularity": 6,
-        "odds": 12.3,
-        "ev": 1.3499930339467627,
-        "marketGap": 5,
+        "tmIndex": 80,
+        "popularity": 3,
+        "odds": 6.2,
+        "ev": 0.6922968421380795,
+        "marketGap": 2,
         "source": "index1"
       },
       "battleCandidates": [
@@ -2679,11 +2610,11 @@
           "id": "2611301008",
           "number": 8,
           "name": "エルフェニックス",
-          "tmIndex": 77,
-          "popularity": 12,
-          "odds": 34.5,
-          "ev": 3.1643968849600475,
-          "marketGap": 10,
+          "tmIndex": 78,
+          "popularity": 8,
+          "odds": 19.9,
+          "ev": 1.861170016468956,
+          "marketGap": 6,
           "source": "index",
           "indexRank": 2
         },
@@ -2691,35 +2622,35 @@
           "id": "2611301003",
           "number": 3,
           "name": "テイクオンミー",
-          "tmIndex": 76,
-          "popularity": 4,
-          "odds": 9.8,
-          "ev": 0.8202722106790038,
-          "marketGap": 1,
+          "tmIndex": 77,
+          "popularity": 5,
+          "odds": 10.1,
+          "ev": 0.8630326023723265,
+          "marketGap": 2,
           "source": "index",
           "indexRank": 3
+        },
+        {
+          "id": "2611301002",
+          "number": 2,
+          "name": "サマーマッドネス",
+          "tmIndex": 76,
+          "popularity": 1,
+          "odds": 4.2,
+          "ev": 0.32750292908038414,
+          "marketGap": -3,
+          "source": "index",
+          "indexRank": 4
         },
         {
           "id": "2611301005",
           "number": 5,
           "name": "パイシャオピン",
           "tmIndex": 76,
-          "popularity": 1,
-          "odds": 2.8,
-          "ev": 0.23436348876542962,
-          "marketGap": -2,
-          "source": "index",
-          "indexRank": 4
-        },
-        {
-          "id": "2611301002",
-          "number": 2,
-          "name": "サマーマッドネス",
-          "tmIndex": 75,
-          "popularity": 2,
-          "odds": 5.5,
-          "ev": 0.41959307338540813,
-          "marketGap": -3,
+          "popularity": 4,
+          "odds": 6.3,
+          "ev": 0.49125439362057616,
+          "marketGap": 0,
           "source": "index",
           "indexRank": 5
         }
@@ -2730,22 +2661,22 @@
           "id": "2611301014",
           "number": 14,
           "name": "ハクシンブライアン",
-          "tmIndex": 79,
-          "popularity": 6,
-          "odds": 12.3,
-          "ev": 1.3499930339467627,
-          "marketGap": 5,
+          "tmIndex": 80,
+          "popularity": 3,
+          "odds": 6.2,
+          "ev": 0.6922968421380795,
+          "marketGap": 2,
           "source": "leader-contender"
         },
         {
           "id": "2611301008",
           "number": 8,
           "name": "エルフェニックス",
-          "tmIndex": 77,
-          "popularity": 12,
-          "odds": 34.5,
-          "ev": 3.1643968849600475,
-          "marketGap": 10,
+          "tmIndex": 78,
+          "popularity": 8,
+          "odds": 19.9,
+          "ev": 1.861170016468956,
+          "marketGap": 6,
           "source": "leader-contender"
         }
       ],
@@ -2754,28 +2685,28 @@
           "id": "2611301008",
           "number": 8,
           "name": "エルフェニックス",
-          "tmIndex": 77,
-          "popularity": 12,
-          "odds": 34.5,
-          "ev": 3.1643968849600475,
-          "marketGap": 10,
+          "tmIndex": 78,
+          "popularity": 8,
+          "odds": 19.9,
+          "ev": 1.861170016468956,
+          "marketGap": 6,
           "source": "index2"
         },
         {
-          "id": "2611301003",
-          "number": 3,
-          "name": "テイクオンミー",
+          "id": "2611301002",
+          "number": 2,
+          "name": "サマーマッドネス",
           "tmIndex": 76,
-          "popularity": 4,
-          "odds": 9.8,
-          "ev": 0.8202722106790038,
-          "marketGap": 1,
+          "popularity": 1,
+          "odds": 4.2,
+          "ev": 0.32750292908038414,
+          "marketGap": -3,
           "source": "evidence",
-          "selectionScore": 67.75,
+          "selectionScore": 68.5,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 66,
-            "form": 63,
+            "ability": 70,
+            "form": 62,
             "training": 69,
             "pace": 73
           }
@@ -2786,10 +2717,10 @@
         "number": 12,
         "name": "ロケットパンチ",
         "tmIndex": 74,
-        "popularity": 14,
-        "odds": 42.9,
-        "ev": 2.9793128334158427,
-        "marketGap": 7,
+        "popularity": 12,
+        "odds": 26.8,
+        "ev": 1.733914124223032,
+        "marketGap": 4,
         "source": "valueWatch"
       },
       "valuePending": false,
@@ -2802,23 +2733,23 @@
             8,
             14
           ],
-          "minOdds": 344.2,
-          "maxOdds": 344.2,
-          "popularity": 82,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 135.5,
+          "maxOdds": 135.5,
+          "popularity": 38,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B32",
           "status": "active"
         },
         "wide": {
           "type": "wide",
           "numbers": [
-            3,
+            2,
             14
           ],
-          "minOdds": 8.3,
-          "maxOdds": 9.3,
-          "popularity": 7,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 3.8,
+          "maxOdds": 4.4,
+          "popularity": 2,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -2828,23 +2759,23 @@
             8,
             14
           ],
-          "minOdds": 23.3,
-          "maxOdds": 25,
-          "popularity": 23,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 31.7,
+          "maxOdds": 34.1,
+          "popularity": 39,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
         "wideOpponent2": {
           "type": "wide",
           "numbers": [
-            3,
+            2,
             14
           ],
-          "minOdds": 8.3,
-          "maxOdds": 9.3,
-          "popularity": 7,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 3.8,
+          "maxOdds": 4.4,
+          "popularity": 2,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -2855,11 +2786,11 @@
           "id": "2611301014",
           "number": 14,
           "name": "ハクシンブライアン",
-          "tmIndex": 79,
-          "popularity": 6,
-          "odds": 12.3,
-          "ev": 1.3499930339467627,
-          "marketGap": 5,
+          "tmIndex": 80,
+          "popularity": 3,
+          "odds": 6.2,
+          "ev": 0.6922968421380795,
+          "marketGap": 2,
           "source": "index1"
         },
         "opponents": [
@@ -2867,11 +2798,11 @@
             "id": "2611301008",
             "number": 8,
             "name": "エルフェニックス",
-            "tmIndex": 77,
-            "popularity": 12,
-            "odds": 34.5,
-            "ev": 3.1643968849600475,
-            "marketGap": 10,
+            "tmIndex": 78,
+            "popularity": 8,
+            "odds": 19.9,
+            "ev": 1.861170016468956,
+            "marketGap": 6,
             "source": "index",
             "indexRank": 2
           },
@@ -2879,23 +2810,23 @@
             "id": "2611301003",
             "number": 3,
             "name": "テイクオンミー",
-            "tmIndex": 76,
-            "popularity": 4,
-            "odds": 9.8,
-            "ev": 0.8202722106790038,
-            "marketGap": 1,
+            "tmIndex": 77,
+            "popularity": 5,
+            "odds": 10.1,
+            "ev": 0.8630326023723265,
+            "marketGap": 2,
             "source": "index",
             "indexRank": 3
           },
           {
-            "id": "2611301005",
-            "number": 5,
-            "name": "パイシャオピン",
+            "id": "2611301002",
+            "number": 2,
+            "name": "サマーマッドネス",
             "tmIndex": 76,
             "popularity": 1,
-            "odds": 2.8,
-            "ev": 0.23436348876542962,
-            "marketGap": -2,
+            "odds": 4.2,
+            "ev": 0.32750292908038414,
+            "marketGap": -3,
             "source": "index",
             "indexRank": 4
           }
@@ -2905,10 +2836,10 @@
           "number": 12,
           "name": "ロケットパンチ",
           "tmIndex": 74,
-          "popularity": 14,
-          "odds": 42.9,
-          "ev": 2.9793128334158427,
-          "marketGap": 7,
+          "popularity": 12,
+          "odds": 26.8,
+          "ev": 1.733914124223032,
+          "marketGap": 4,
           "source": "valueWatch"
         },
         "tickets": [
@@ -2931,7 +2862,7 @@
           {
             "type": "trio",
             "numbers": [
-              5,
+              2,
               8,
               14
             ],
@@ -2949,8 +2880,8 @@
           {
             "type": "trio",
             "numbers": [
+              2,
               3,
-              5,
               14
             ],
             "units": 1
@@ -2967,7 +2898,7 @@
           {
             "type": "trio",
             "numbers": [
-              5,
+              2,
               12,
               14
             ],
@@ -2979,15 +2910,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 72.5,
+        "score": 73.2,
         "coverage": 1,
         "components": {
-          "axisIndex": 79,
+          "axisIndex": 80,
           "indexGap": 2,
           "gapStrength": 62,
-          "axisCore": 68.3,
+          "axisCore": 69.3,
           "conditionFit": 78.5,
-          "opponentDepth": 72.8
+          "opponentDepth": 73.7
         }
       }
     },
@@ -3010,10 +2941,10 @@
         "id": "2611301104",
         "number": 4,
         "name": "ザーフィル",
-        "tmIndex": 80,
+        "tmIndex": 81,
         "popularity": 2,
-        "odds": 5.4,
-        "ev": 0.5037166024986865,
+        "odds": 5.3,
+        "ev": 0.4910988470157323,
         "marketGap": 1,
         "source": "index1"
       },
@@ -3022,35 +2953,35 @@
           "id": "2611301108",
           "number": 8,
           "name": "ヘリオトロープ",
-          "tmIndex": 79,
+          "tmIndex": 81,
           "popularity": 4,
-          "odds": 8.5,
-          "ev": 0.7260577432157116,
-          "marketGap": 2,
+          "odds": 8.4,
+          "ev": 0.7783453424400286,
+          "marketGap": 3,
           "source": "index",
           "indexRank": 2
+        },
+        {
+          "id": "2611301102",
+          "number": 2,
+          "name": "エブリーポッシブル",
+          "tmIndex": 79,
+          "popularity": 8,
+          "odds": 22.2,
+          "ev": 1.7267939812227,
+          "marketGap": 5,
+          "source": "index",
+          "indexRank": 3
         },
         {
           "id": "2611301103",
           "number": 3,
           "name": "オンザムービー",
-          "tmIndex": 78,
+          "tmIndex": 79,
           "popularity": 1,
-          "odds": 2.3,
-          "ev": 0.179701892786308,
+          "odds": 3.2,
+          "ev": 0.24890724053660543,
           "marketGap": -2,
-          "source": "index",
-          "indexRank": 3
-        },
-        {
-          "id": "2611301111",
-          "number": 11,
-          "name": "ザックザク",
-          "tmIndex": 78,
-          "popularity": 6,
-          "odds": 18.7,
-          "ev": 1.4610545196104172,
-          "marketGap": 3,
           "source": "index",
           "indexRank": 4
         },
@@ -3058,25 +2989,25 @@
           "id": "2611301101",
           "number": 1,
           "name": "ヴァンドーム",
-          "tmIndex": 77,
+          "tmIndex": 78,
           "popularity": 3,
-          "odds": 7.2,
-          "ev": 0.5139610045814713,
+          "odds": 6.5,
+          "ev": 0.46245926886129224,
           "marketGap": -2,
           "source": "index",
           "indexRank": 5
         }
       ],
-      "leaderStatus": "contested",
+      "leaderStatus": "tied",
       "leaderContenders": [
         {
           "id": "2611301104",
           "number": 4,
           "name": "ザーフィル",
-          "tmIndex": 80,
+          "tmIndex": 81,
           "popularity": 2,
-          "odds": 5.4,
-          "ev": 0.5037166024986865,
+          "odds": 5.3,
+          "ev": 0.4910988470157323,
           "marketGap": 1,
           "source": "leader-contender"
         },
@@ -3084,22 +3015,22 @@
           "id": "2611301108",
           "number": 8,
           "name": "ヘリオトロープ",
-          "tmIndex": 79,
+          "tmIndex": 81,
           "popularity": 4,
-          "odds": 8.5,
-          "ev": 0.7260577432157116,
-          "marketGap": 2,
+          "odds": 8.4,
+          "ev": 0.7783453424400286,
+          "marketGap": 3,
           "source": "leader-contender"
         },
         {
-          "id": "2611301103",
-          "number": 3,
-          "name": "オンザムービー",
-          "tmIndex": 78,
-          "popularity": 1,
-          "odds": 2.3,
-          "ev": 0.179701892786308,
-          "marketGap": -2,
+          "id": "2611301102",
+          "number": 2,
+          "name": "エブリーポッシブル",
+          "tmIndex": 79,
+          "popularity": 8,
+          "odds": 22.2,
+          "ev": 1.7267939812227,
+          "marketGap": 5,
           "source": "leader-contender"
         }
       ],
@@ -3108,47 +3039,47 @@
           "id": "2611301108",
           "number": 8,
           "name": "ヘリオトロープ",
-          "tmIndex": 79,
+          "tmIndex": 81,
           "popularity": 4,
-          "odds": 8.5,
-          "ev": 0.7260577432157116,
-          "marketGap": 2,
+          "odds": 8.4,
+          "ev": 0.7783453424400286,
+          "marketGap": 3,
           "source": "index2"
         },
         {
-          "id": "2611301111",
-          "number": 11,
-          "name": "ザックザク",
-          "tmIndex": 78,
-          "popularity": 6,
-          "odds": 18.7,
-          "ev": 1.4610545196104172,
-          "marketGap": 3,
+          "id": "2611301102",
+          "number": 2,
+          "name": "エブリーポッシブル",
+          "tmIndex": 79,
+          "popularity": 8,
+          "odds": 22.2,
+          "ev": 1.7267939812227,
+          "marketGap": 5,
           "source": "evidence",
-          "selectionScore": 69.25,
+          "selectionScore": 70,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 66,
-            "form": 66,
-            "training": 72,
+            "ability": 72,
+            "form": 65,
+            "training": 70,
             "pace": 73
           }
         }
       ],
       "valueWatch": {
-        "id": "2611301109",
-        "number": 9,
-        "name": "コスモストーム",
-        "tmIndex": 77,
-        "popularity": 12,
-        "odds": 37,
-        "ev": 2.6411884957658938,
-        "marketGap": 7,
+        "id": "2611301111",
+        "number": 11,
+        "name": "ザックザク",
+        "tmIndex": 78,
+        "popularity": 14,
+        "odds": 40.6,
+        "ev": 2.888591740887456,
+        "marketGap": 9,
         "source": "valueWatch"
       },
       "valuePending": false,
       "topConfidence": "high",
-      "indexGap": 1,
+      "indexGap": 0,
       "ticketOdds": {
         "quinella": {
           "type": "quinella",
@@ -3156,23 +3087,23 @@
             4,
             8
           ],
-          "minOdds": 19.7,
-          "maxOdds": 19.7,
+          "minOdds": 19.4,
+          "maxOdds": 19.4,
           "popularity": 5,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B32",
           "status": "active"
         },
         "wide": {
           "type": "wide",
           "numbers": [
-            4,
-            11
+            2,
+            4
           ],
-          "minOdds": 31.9,
-          "maxOdds": 35.3,
-          "popularity": 38,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 19.8,
+          "maxOdds": 22.9,
+          "popularity": 23,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -3182,23 +3113,23 @@
             4,
             8
           ],
-          "minOdds": 5.3,
-          "maxOdds": 5.9,
+          "minOdds": 5.7,
+          "maxOdds": 6.6,
           "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         },
         "wideOpponent2": {
           "type": "wide",
           "numbers": [
-            4,
-            11
+            2,
+            4
           ],
-          "minOdds": 31.9,
-          "maxOdds": 35.3,
-          "popularity": 38,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 19.8,
+          "maxOdds": 22.9,
+          "popularity": 23,
+          "updatedAt": "2026-11-30T09:42",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -3209,10 +3140,10 @@
           "id": "2611301104",
           "number": 4,
           "name": "ザーフィル",
-          "tmIndex": 80,
+          "tmIndex": 81,
           "popularity": 2,
-          "odds": 5.4,
-          "ev": 0.5037166024986865,
+          "odds": 5.3,
+          "ev": 0.4910988470157323,
           "marketGap": 1,
           "source": "index1"
         },
@@ -3221,48 +3152,48 @@
             "id": "2611301108",
             "number": 8,
             "name": "ヘリオトロープ",
-            "tmIndex": 79,
+            "tmIndex": 81,
             "popularity": 4,
-            "odds": 8.5,
-            "ev": 0.7260577432157116,
-            "marketGap": 2,
+            "odds": 8.4,
+            "ev": 0.7783453424400286,
+            "marketGap": 3,
             "source": "index",
             "indexRank": 2
+          },
+          {
+            "id": "2611301102",
+            "number": 2,
+            "name": "エブリーポッシブル",
+            "tmIndex": 79,
+            "popularity": 8,
+            "odds": 22.2,
+            "ev": 1.7267939812227,
+            "marketGap": 5,
+            "source": "index",
+            "indexRank": 3
           },
           {
             "id": "2611301103",
             "number": 3,
             "name": "オンザムービー",
-            "tmIndex": 78,
+            "tmIndex": 79,
             "popularity": 1,
-            "odds": 2.3,
-            "ev": 0.179701892786308,
+            "odds": 3.2,
+            "ev": 0.24890724053660543,
             "marketGap": -2,
-            "source": "index",
-            "indexRank": 3
-          },
-          {
-            "id": "2611301111",
-            "number": 11,
-            "name": "ザックザク",
-            "tmIndex": 78,
-            "popularity": 6,
-            "odds": 18.7,
-            "ev": 1.4610545196104172,
-            "marketGap": 3,
             "source": "index",
             "indexRank": 4
           }
         ],
         "valueHorse": {
-          "id": "2611301109",
-          "number": 9,
-          "name": "コスモストーム",
-          "tmIndex": 77,
-          "popularity": 12,
-          "odds": 37,
-          "ev": 2.6411884957658938,
-          "marketGap": 7,
+          "id": "2611301111",
+          "number": 11,
+          "name": "ザックザク",
+          "tmIndex": 78,
+          "popularity": 14,
+          "odds": 40.6,
+          "ev": 2.888591740887456,
+          "marketGap": 9,
           "source": "valueWatch"
         },
         "tickets": [
@@ -3270,6 +3201,15 @@
             "type": "win",
             "numbers": [
               4
+            ],
+            "units": 1
+          },
+          {
+            "type": "trio",
+            "numbers": [
+              2,
+              4,
+              8
             ],
             "units": 1
           },
@@ -3294,16 +3234,16 @@
           {
             "type": "trio",
             "numbers": [
-              4,
-              8,
-              9
+              2,
+              3,
+              4
             ],
             "units": 1
           },
           {
             "type": "trio",
             "numbers": [
-              3,
+              2,
               4,
               11
             ],
@@ -3314,15 +3254,6 @@
             "numbers": [
               3,
               4,
-              9
-            ],
-            "units": 1
-          },
-          {
-            "type": "trio",
-            "numbers": [
-              4,
-              9,
               11
             ],
             "units": 1
@@ -3333,15 +3264,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 72.3,
+        "score": 72,
         "coverage": 1,
         "components": {
-          "axisIndex": 80,
-          "indexGap": 1,
-          "gapStrength": 56,
-          "axisCore": 69.7,
+          "axisIndex": 81,
+          "indexGap": 0,
+          "gapStrength": 50,
+          "axisCore": 71.5,
           "conditionFit": 79.5,
-          "opponentDepth": 74.6
+          "opponentDepth": 76.1
         }
       }
     },
@@ -3364,10 +3295,10 @@
         "id": "2611301203",
         "number": 3,
         "name": "ワディアルリヤハ",
-        "tmIndex": 80,
+        "tmIndex": 81,
         "popularity": 2,
-        "odds": 5,
-        "ev": 0.5463012376114841,
+        "odds": 5.7,
+        "ev": 0.6265228208024677,
         "marketGap": 1,
         "source": "index1"
       },
@@ -3376,11 +3307,11 @@
           "id": "2611301202",
           "number": 2,
           "name": "ヤマニンアレシス",
-          "tmIndex": 79,
-          "popularity": 4,
-          "odds": 7.6,
-          "ev": 0.7603884341286554,
-          "marketGap": 2,
+          "tmIndex": 80,
+          "popularity": 3,
+          "odds": 8.1,
+          "ev": 0.8161722687790693,
+          "marketGap": 1,
           "source": "index",
           "indexRank": 2
         },
@@ -3389,10 +3320,10 @@
           "number": 8,
           "name": "ペールノエル",
           "tmIndex": 78,
-          "popularity": 3,
-          "odds": 7.2,
-          "ev": 0.6589113467643238,
-          "marketGap": 0,
+          "popularity": 1,
+          "odds": 4.7,
+          "ev": 0.39666783290515634,
+          "marketGap": -2,
           "source": "index",
           "indexRank": 3
         },
@@ -3400,11 +3331,11 @@
           "id": "2611301201",
           "number": 1,
           "name": "ピエドゥラパン",
-          "tmIndex": 73,
-          "popularity": 1,
-          "odds": 4.1,
-          "ev": 0.2359805172139821,
-          "marketGap": -3,
+          "tmIndex": 74,
+          "popularity": 6,
+          "odds": 11.4,
+          "ev": 0.6655700888142145,
+          "marketGap": 2,
           "source": "index",
           "indexRank": 4
         },
@@ -3412,11 +3343,11 @@
           "id": "2611301204",
           "number": 4,
           "name": "ラヴノー",
-          "tmIndex": 73,
-          "popularity": 9,
-          "odds": 21.2,
-          "ev": 1.2201919426674197,
-          "marketGap": 5,
+          "tmIndex": 74,
+          "popularity": 7,
+          "odds": 16.3,
+          "ev": 0.9516484603220787,
+          "marketGap": 3,
           "source": "index",
           "indexRank": 5
         }
@@ -3427,10 +3358,10 @@
           "id": "2611301203",
           "number": 3,
           "name": "ワディアルリヤハ",
-          "tmIndex": 80,
+          "tmIndex": 81,
           "popularity": 2,
-          "odds": 5,
-          "ev": 0.5463012376114841,
+          "odds": 5.7,
+          "ev": 0.6265228208024677,
           "marketGap": 1,
           "source": "leader-contender"
         },
@@ -3438,22 +3369,11 @@
           "id": "2611301202",
           "number": 2,
           "name": "ヤマニンアレシス",
-          "tmIndex": 79,
-          "popularity": 4,
-          "odds": 7.6,
-          "ev": 0.7603884341286554,
-          "marketGap": 2,
-          "source": "leader-contender"
-        },
-        {
-          "id": "2611301208",
-          "number": 8,
-          "name": "ペールノエル",
-          "tmIndex": 78,
+          "tmIndex": 80,
           "popularity": 3,
-          "odds": 7.2,
-          "ev": 0.6589113467643238,
-          "marketGap": 0,
+          "odds": 8.1,
+          "ev": 0.8161722687790693,
+          "marketGap": 1,
           "source": "leader-contender"
         }
       ],
@@ -3462,11 +3382,11 @@
           "id": "2611301202",
           "number": 2,
           "name": "ヤマニンアレシス",
-          "tmIndex": 79,
-          "popularity": 4,
-          "odds": 7.6,
-          "ev": 0.7603884341286554,
-          "marketGap": 2,
+          "tmIndex": 80,
+          "popularity": 3,
+          "odds": 8.1,
+          "ev": 0.8161722687790693,
+          "marketGap": 1,
           "source": "index2"
         },
         {
@@ -3474,15 +3394,15 @@
           "number": 8,
           "name": "ペールノエル",
           "tmIndex": 78,
-          "popularity": 3,
-          "odds": 7.2,
-          "ev": 0.6589113467643238,
-          "marketGap": 0,
+          "popularity": 1,
+          "odds": 4.7,
+          "ev": 0.39666783290515634,
+          "marketGap": -2,
           "source": "evidence",
-          "selectionScore": 70.75,
+          "selectionScore": 71.25,
           "selectionCoverage": 1,
           "selectionEvidence": {
-            "ability": 68,
+            "ability": 70,
             "form": 66,
             "training": 76,
             "pace": 73
@@ -3490,14 +3410,14 @@
         }
       ],
       "valueWatch": {
-        "id": "2611301209",
-        "number": 9,
-        "name": "カフェラバー",
+        "id": "2611301214",
+        "number": 14,
+        "name": "ディーズメンフィス",
         "tmIndex": 73,
-        "popularity": 11,
-        "odds": 30.4,
-        "ev": 1.7497092008061113,
-        "marketGap": 7,
+        "popularity": 14,
+        "odds": 30,
+        "ev": 1.592385382729623,
+        "marketGap": 6,
         "source": "valueWatch"
       },
       "valuePending": false,
@@ -3510,10 +3430,10 @@
             2,
             3
           ],
-          "minOdds": 8.3,
-          "maxOdds": 8.3,
+          "minOdds": 8.5,
+          "maxOdds": 8.5,
           "popularity": 1,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B32",
           "status": "active"
         },
@@ -3523,10 +3443,10 @@
             3,
             8
           ],
-          "minOdds": 6.5,
-          "maxOdds": 10.5,
-          "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 4.1,
+          "maxOdds": 4.6,
+          "popularity": 2,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -3536,10 +3456,10 @@
             2,
             3
           ],
-          "minOdds": 3.3,
-          "maxOdds": 3.5,
+          "minOdds": 3.7,
+          "maxOdds": 4.1,
           "popularity": 1,
-          "updatedAt": "2026-11-29T20:08",
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         },
@@ -3549,10 +3469,10 @@
             3,
             8
           ],
-          "minOdds": 6.5,
-          "maxOdds": 10.5,
-          "popularity": 3,
-          "updatedAt": "2026-11-29T20:08",
+          "minOdds": 4.1,
+          "maxOdds": 4.6,
+          "popularity": 2,
+          "updatedAt": "2026-11-30T09:43",
           "source": "JV-Link 0B33",
           "status": "active"
         }
@@ -3563,10 +3483,10 @@
           "id": "2611301203",
           "number": 3,
           "name": "ワディアルリヤハ",
-          "tmIndex": 80,
+          "tmIndex": 81,
           "popularity": 2,
-          "odds": 5,
-          "ev": 0.5463012376114841,
+          "odds": 5.7,
+          "ev": 0.6265228208024677,
           "marketGap": 1,
           "source": "index1"
         },
@@ -3575,11 +3495,11 @@
             "id": "2611301202",
             "number": 2,
             "name": "ヤマニンアレシス",
-            "tmIndex": 79,
-            "popularity": 4,
-            "odds": 7.6,
-            "ev": 0.7603884341286554,
-            "marketGap": 2,
+            "tmIndex": 80,
+            "popularity": 3,
+            "odds": 8.1,
+            "ev": 0.8161722687790693,
+            "marketGap": 1,
             "source": "index",
             "indexRank": 2
           },
@@ -3588,10 +3508,10 @@
             "number": 8,
             "name": "ペールノエル",
             "tmIndex": 78,
-            "popularity": 3,
-            "odds": 7.2,
-            "ev": 0.6589113467643238,
-            "marketGap": 0,
+            "popularity": 1,
+            "odds": 4.7,
+            "ev": 0.39666783290515634,
+            "marketGap": -2,
             "source": "index",
             "indexRank": 3
           },
@@ -3599,24 +3519,24 @@
             "id": "2611301201",
             "number": 1,
             "name": "ピエドゥラパン",
-            "tmIndex": 73,
-            "popularity": 1,
-            "odds": 4.1,
-            "ev": 0.2359805172139821,
-            "marketGap": -3,
+            "tmIndex": 74,
+            "popularity": 6,
+            "odds": 11.4,
+            "ev": 0.6655700888142145,
+            "marketGap": 2,
             "source": "index",
             "indexRank": 4
           }
         ],
         "valueHorse": {
-          "id": "2611301209",
-          "number": 9,
-          "name": "カフェラバー",
+          "id": "2611301214",
+          "number": 14,
+          "name": "ディーズメンフィス",
           "tmIndex": 73,
-          "popularity": 11,
-          "odds": 30.4,
-          "ev": 1.7497092008061113,
-          "marketGap": 7,
+          "popularity": 14,
+          "odds": 30,
+          "ev": 1.592385382729623,
+          "marketGap": 6,
           "source": "valueWatch"
         },
         "tickets": [
@@ -3650,7 +3570,7 @@
             "numbers": [
               2,
               3,
-              9
+              14
             ],
             "units": 1
           },
@@ -3668,7 +3588,7 @@
             "numbers": [
               3,
               8,
-              9
+              14
             ],
             "units": 1
           },
@@ -3677,7 +3597,7 @@
             "numbers": [
               1,
               3,
-              9
+              14
             ],
             "units": 1
           }
@@ -3687,15 +3607,15 @@
       },
       "battleProfile": {
         "ruleVersion": "battle-readiness-v1",
-        "score": 72.5,
+        "score": 73.1,
         "coverage": 1,
         "components": {
-          "axisIndex": 80,
+          "axisIndex": 81,
           "indexGap": 1,
           "gapStrength": 56,
-          "axisCore": 70.7,
+          "axisCore": 71.7,
           "conditionFit": 78.5,
-          "opponentDepth": 75.3
+          "opponentDepth": 76.1
         }
       }
     }

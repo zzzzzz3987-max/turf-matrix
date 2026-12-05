@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "status": "frozen-pre-race-shadow",
+  "modelVersion": "public-role-evidence-shadow-v4",
+  "frozenAt": "2026-12-05T11:55:13.251Z",
+  "raceDate": "2026-12-06",
+  "productionConnected": false,
+  "policy": {
+    "currentRaceResultRead": false,
+    "futureRaceShapeJoinAllowed": false,
+    "historicalOfficialLapsUsed": true,
+    "marketUsedForEligibilityAndFinalTieBreakOnly": true,
+    "evUsedForRanking": false,
+    "abstentionAllowed": true,
+    "tmIndexChanged": false
+  },
+  "source": {
+    "input": "tools/week-data.batch-candidate.json",
+    "inputSha256": "9084184d875ee49f94fc28051f78d1b08762f43fbbbfeed3fa054fb0f943ba3a",
+    "history": "data/master/race-shape-history.json",
+    "historySha256": "12db9fc876a477035c931282560f4e188afd5e80f10416ff891da2f9c4d8c526",
+    "historyRaceCount": 4210
+  },
+  "summary": {
+    "raceCount": 10,
+    "evidenceValueCount": 2,
+    "evidenceDangerCount": 9,
+    "valueAbstainedCount": 5,
+    "dangerAbstainedCount": 1,
+    "valueChangedCount": 5,
+    "dangerChangedCount": 1
+  },
+  "predictionSha256": "02788ddbdb32b200583dcdec454a8424d4fd05030dee6dbff73e2aa4f6314233",
+  "predictions": [
+    {
+      "raceId": "2026-12-06-阪神-9R",
+      "bundleId": "2026-12-06-hanshin-09R",
+      "track": "阪神",
+      "raceNumber": 9,
+      "raceName": "豊中特別",
+      "productionValue": null,
+      "paceValue": null,
+      "evidenceValue": null,
+      "productionDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ハイディージェン",
+        "popularity": 2,
+        "tmIndex": 62,
+        "indexRank": 8
+      },
+      "paceDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ハイディージェン",
+        "popularity": 2,
+        "tmIndex": 62,
+        "indexRank": 8
+      },
+      "evidenceDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ハイディージェン",
+        "popularity": 2,
+        "tmIndex": 62,
+        "indexRank": 8,
+        "marketGap": -6,
+        "qualityScore": 57.78,
+        "foundationScore": 54.17,
+        "conditionScore": 62.76,
+        "evidenceRoleQuality": 57.78,
+        "dangerStrength": 51,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "ability",
+            "label": "地力評価が低い",
+            "severity": 2
+          },
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          },
+          {
+            "key": "distance",
+            "label": "距離条件に不安",
+            "severity": 2
+          },
+          {
+            "key": "cadence",
+            "label": "根幹・非根幹の適性に不安",
+            "severity": 1
+          },
+          {
+            "key": "load",
+            "label": "斤量条件に不安",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 7,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 45,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": -2,
+          "load": -1,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中山-9R",
+      "bundleId": "2026-12-06-nakayama-09R",
+      "track": "中山",
+      "raceNumber": 9,
+      "raceName": "南総ステークス",
+      "productionValue": {
+        "id": "2612060911",
+        "number": 11,
+        "name": "アサクサグレース",
+        "popularity": 10,
+        "tmIndex": 76,
+        "indexRank": 3
+      },
+      "paceValue": {
+        "id": "2612060906",
+        "number": 6,
+        "name": "カウンターセブン",
+        "popularity": 6,
+        "tmIndex": 75,
+        "indexRank": 4
+      },
+      "evidenceValue": null,
+      "productionDanger": null,
+      "paceDanger": {
+        "id": "2612060914",
+        "number": 14,
+        "name": "ハッピーエンジェル",
+        "popularity": 2,
+        "tmIndex": 73,
+        "indexRank": 7
+      },
+      "evidenceDanger": {
+        "id": "2612060914",
+        "number": 14,
+        "name": "ハッピーエンジェル",
+        "popularity": 2,
+        "tmIndex": 73,
+        "indexRank": 7,
+        "marketGap": -3,
+        "qualityScore": 65.72,
+        "foundationScore": 64.52,
+        "conditionScore": 67.38,
+        "evidenceRoleQuality": 65.72,
+        "dangerStrength": 27,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "paceFit",
+            "label": "今回展開が合う",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 1,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 55,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 0,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 1
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中京-9R",
+      "bundleId": "2026-12-06-chukyo-09R",
+      "track": "中京",
+      "raceNumber": 9,
+      "raceName": "栄特別",
+      "productionValue": {
+        "id": "2612060904",
+        "number": 4,
+        "name": "テンダーワーズ",
+        "popularity": 11,
+        "tmIndex": 72,
+        "indexRank": 5
+      },
+      "paceValue": {
+        "id": "2612060902",
+        "number": 2,
+        "name": "オプレントジュエル",
+        "popularity": 7,
+        "tmIndex": 72,
+        "indexRank": 4
+      },
+      "evidenceValue": null,
+      "productionDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ウアーシュプルング",
+        "popularity": 4,
+        "tmIndex": 68,
+        "indexRank": 16
+      },
+      "paceDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ウアーシュプルング",
+        "popularity": 4,
+        "tmIndex": 68,
+        "indexRank": 16
+      },
+      "evidenceDanger": {
+        "id": "2612060907",
+        "number": 7,
+        "name": "ウアーシュプルング",
+        "popularity": 4,
+        "tmIndex": 68,
+        "indexRank": 16,
+        "marketGap": -12,
+        "qualityScore": 61.69,
+        "foundationScore": 56.76,
+        "conditionScore": 68.5,
+        "evidenceRoleQuality": 61.69,
+        "dangerStrength": 63,
+        "supports": [],
+        "risks": [
+          {
+            "key": "ability",
+            "label": "地力評価が低い",
+            "severity": 2
+          },
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          },
+          {
+            "key": "training",
+            "label": "調教評価が低い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 4,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 53,
+          "distanceDirection": 0,
+          "distanceTransition": 1,
+          "distanceCadence": 1,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-阪神-10R",
+      "bundleId": "2026-12-06-hanshin-10R",
+      "track": "阪神",
+      "raceNumber": 10,
+      "raceName": "元町ステークス",
+      "productionValue": {
+        "id": "2612061007",
+        "number": 7,
+        "name": "マイネルフルムーン",
+        "popularity": 7,
+        "tmIndex": 75,
+        "indexRank": 5
+      },
+      "paceValue": {
+        "id": "2612061007",
+        "number": 7,
+        "name": "マイネルフルムーン",
+        "popularity": 7,
+        "tmIndex": 75,
+        "indexRank": 5
+      },
+      "evidenceValue": null,
+      "productionDanger": {
+        "id": "2612061002",
+        "number": 2,
+        "name": "ガジュノリ",
+        "popularity": 3,
+        "tmIndex": 73,
+        "indexRank": 8
+      },
+      "paceDanger": {
+        "id": "2612061002",
+        "number": 2,
+        "name": "ガジュノリ",
+        "popularity": 3,
+        "tmIndex": 73,
+        "indexRank": 8
+      },
+      "evidenceDanger": {
+        "id": "2612061002",
+        "number": 2,
+        "name": "ガジュノリ",
+        "popularity": 3,
+        "tmIndex": 73,
+        "indexRank": 8,
+        "marketGap": -5,
+        "qualityScore": 65.77,
+        "foundationScore": 65.23,
+        "conditionScore": 66.52,
+        "evidenceRoleQuality": 65.77,
+        "dangerStrength": 29,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "distance",
+            "label": "今回距離に対応",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 1,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 54,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 1,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中山-10R",
+      "bundleId": "2026-12-06-nakayama-10R",
+      "track": "中山",
+      "raceNumber": 10,
+      "raceName": "市川ステークス",
+      "productionValue": {
+        "id": "2612061013",
+        "number": 13,
+        "name": "チギリ",
+        "popularity": 11,
+        "tmIndex": 71,
+        "indexRank": 6
+      },
+      "paceValue": null,
+      "evidenceValue": null,
+      "productionDanger": null,
+      "paceDanger": {
+        "id": "2612061011",
+        "number": 11,
+        "name": "ラオラシオン",
+        "popularity": 1,
+        "tmIndex": 68,
+        "indexRank": 13
+      },
+      "evidenceDanger": {
+        "id": "2612061011",
+        "number": 11,
+        "name": "ラオラシオン",
+        "popularity": 1,
+        "tmIndex": 68,
+        "indexRank": 13,
+        "marketGap": -10,
+        "qualityScore": 61.77,
+        "foundationScore": 58.33,
+        "conditionScore": 66.53,
+        "evidenceRoleQuality": 61.77,
+        "dangerStrength": 64,
+        "supports": [],
+        "risks": [
+          {
+            "key": "ability",
+            "label": "地力評価が低い",
+            "severity": 2
+          },
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 3,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 50,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": -1,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中京-10R",
+      "bundleId": "2026-12-06-chukyo-10R",
+      "track": "中京",
+      "raceNumber": 10,
+      "raceName": "志摩特別",
+      "productionValue": {
+        "id": "2612061003",
+        "number": 3,
+        "name": "クールデイトナ",
+        "popularity": 9,
+        "tmIndex": 76,
+        "indexRank": 4
+      },
+      "paceValue": {
+        "id": "2612061003",
+        "number": 3,
+        "name": "クールデイトナ",
+        "popularity": 9,
+        "tmIndex": 76,
+        "indexRank": 4
+      },
+      "evidenceValue": {
+        "id": "2612061003",
+        "number": 3,
+        "name": "クールデイトナ",
+        "popularity": 9,
+        "tmIndex": 76,
+        "indexRank": 4,
+        "marketGap": 5,
+        "qualityScore": 68.46,
+        "foundationScore": 66.07,
+        "conditionScore": 71.76,
+        "evidenceRoleQuality": 68.46,
+        "dangerStrength": null,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "distance",
+            "label": "今回距離に対応",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 1,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 55,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 1,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      },
+      "productionDanger": {
+        "id": "2612061010",
+        "number": 10,
+        "name": "ミッキースターダム",
+        "popularity": 3,
+        "tmIndex": 73,
+        "indexRank": 7
+      },
+      "paceDanger": {
+        "id": "2612061009",
+        "number": 9,
+        "name": "イージーライダー",
+        "popularity": 1,
+        "tmIndex": 73,
+        "indexRank": 6
+      },
+      "evidenceDanger": {
+        "id": "2612061009",
+        "number": 9,
+        "name": "イージーライダー",
+        "popularity": 1,
+        "tmIndex": 73,
+        "indexRank": 6,
+        "marketGap": -5,
+        "qualityScore": 67.03,
+        "foundationScore": 64.08,
+        "conditionScore": 71.1,
+        "evidenceRoleQuality": 67.03,
+        "dangerStrength": 31,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "distance",
+            "label": "今回距離に対応",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          },
+          {
+            "key": "load",
+            "label": "斤量条件に不安",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 2,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 51,
+          "distanceDirection": 1,
+          "distanceTransition": 1,
+          "distanceCadence": 3,
+          "load": -1,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-阪神-11R",
+      "bundleId": "2026-12-06-hanshin-11R",
+      "track": "阪神",
+      "raceNumber": 11,
+      "raceName": "りんくうステークス",
+      "productionValue": {
+        "id": "2612061111",
+        "number": 11,
+        "name": "ショウナンアビアス",
+        "popularity": 8,
+        "tmIndex": 74,
+        "indexRank": 4
+      },
+      "paceValue": {
+        "id": "2612061110",
+        "number": 10,
+        "name": "カルプスペルシュ",
+        "popularity": 11,
+        "tmIndex": 73,
+        "indexRank": 5
+      },
+      "evidenceValue": null,
+      "productionDanger": null,
+      "paceDanger": {
+        "id": "2612061109",
+        "number": 9,
+        "name": "ジョーメッドヴィン",
+        "popularity": 4,
+        "tmIndex": 71,
+        "indexRank": 10
+      },
+      "evidenceDanger": {
+        "id": "2612061109",
+        "number": 9,
+        "name": "ジョーメッドヴィン",
+        "popularity": 4,
+        "tmIndex": 71,
+        "indexRank": 10,
+        "marketGap": -5,
+        "qualityScore": 65.57,
+        "foundationScore": 64.72,
+        "conditionScore": 66.74,
+        "evidenceRoleQuality": 65.57,
+        "dangerStrength": 33,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          },
+          {
+            "key": "load",
+            "label": "斤量条件に不安",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 2,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 54,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 1,
+          "load": -2,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中山-11R",
+      "bundleId": "2026-12-06-nakayama-11R",
+      "track": "中山",
+      "raceNumber": 11,
+      "raceName": "ラピスラズリＳ",
+      "productionValue": {
+        "id": "2612061115",
+        "number": 15,
+        "name": "エコロレジーナ",
+        "popularity": 12,
+        "tmIndex": 76,
+        "indexRank": 7
+      },
+      "paceValue": {
+        "id": "2612061107",
+        "number": 7,
+        "name": "カウスリップ",
+        "popularity": 7,
+        "tmIndex": 80,
+        "indexRank": 4
+      },
+      "evidenceValue": {
+        "id": "2612061107",
+        "number": 7,
+        "name": "カウスリップ",
+        "popularity": 7,
+        "tmIndex": 80,
+        "indexRank": 4,
+        "marketGap": 3,
+        "qualityScore": 71.08,
+        "foundationScore": 69.65,
+        "conditionScore": 73.05,
+        "evidenceRoleQuality": 71.08,
+        "dangerStrength": null,
+        "supports": [
+          {
+            "key": "form",
+            "label": "近走内容良好",
+            "severity": 1
+          },
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "distance",
+            "label": "今回距離に対応",
+            "severity": 1
+          },
+          {
+            "key": "load",
+            "label": "斤量実績あり",
+            "severity": 1
+          }
+        ],
+        "risks": [],
+        "protections": [
+          {
+            "key": "distance",
+            "label": "距離変更への実績",
+            "severity": 1
+          },
+          {
+            "key": "load",
+            "label": "重い斤量を克服済み",
+            "severity": 1
+          }
+        ],
+        "riskPoints": 0,
+        "protectionPoints": 2,
+        "components": {
+          "opponentQuality": 53,
+          "distanceDirection": 2,
+          "distanceTransition": 0,
+          "distanceCadence": 2,
+          "load": 1,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 0
+        }
+      },
+      "productionDanger": null,
+      "paceDanger": {
+        "id": "2612061112",
+        "number": 12,
+        "name": "メイショウヨゾラ",
+        "popularity": 1,
+        "tmIndex": 75,
+        "indexRank": 9
+      },
+      "evidenceDanger": {
+        "id": "2612061112",
+        "number": 12,
+        "name": "メイショウヨゾラ",
+        "popularity": 1,
+        "tmIndex": 75,
+        "indexRank": 9,
+        "marketGap": -8,
+        "qualityScore": 67.73,
+        "foundationScore": 66.17,
+        "conditionScore": 69.88,
+        "evidenceRoleQuality": 67.73,
+        "dangerStrength": 40,
+        "supports": [
+          {
+            "key": "training",
+            "label": "調教良好",
+            "severity": 1
+          },
+          {
+            "key": "paceFit",
+            "label": "今回展開が合う",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          }
+        ],
+        "protections": [],
+        "riskPoints": 1,
+        "protectionPoints": 0,
+        "components": {
+          "opponentQuality": 54,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 1,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 1
+        }
+      }
+    },
+    {
+      "raceId": "2026-12-06-中京-11R",
+      "bundleId": "2026-12-06-chukyo-11R",
+      "track": "中京",
+      "raceNumber": 11,
+      "raceName": "チャンピオンズカップ",
+      "productionValue": {
+        "id": "2612061101",
+        "number": 1,
+        "name": "ヴァルツァーシャル",
+        "popularity": 10,
+        "tmIndex": 78,
+        "indexRank": 8
+      },
+      "paceValue": null,
+      "evidenceValue": null,
+      "productionDanger": null,
+      "paceDanger": {
+        "id": "2612061113",
+        "number": 13,
+        "name": "ダブルハートボンド",
+        "popularity": 2,
+        "tmIndex": 82,
+        "indexRank": 5
+      },
+      "evidenceDanger": null
+    },
+    {
+      "raceId": "2026-12-06-中京-12R",
+      "bundleId": "2026-12-06-chukyo-12R",
+      "track": "中京",
+      "raceNumber": 12,
+      "raceName": "鳴海特別",
+      "productionValue": {
+        "id": "2612061205",
+        "number": 5,
+        "name": "ワイズギャング",
+        "popularity": 11,
+        "tmIndex": 75,
+        "indexRank": 4
+      },
+      "paceValue": {
+        "id": "2612061205",
+        "number": 5,
+        "name": "ワイズギャング",
+        "popularity": 11,
+        "tmIndex": 75,
+        "indexRank": 4
+      },
+      "evidenceValue": null,
+      "productionDanger": {
+        "id": "2612061203",
+        "number": 3,
+        "name": "マーゴットサンズ",
+        "popularity": 3,
+        "tmIndex": 74,
+        "indexRank": 8
+      },
+      "paceDanger": {
+        "id": "2612061203",
+        "number": 3,
+        "name": "マーゴットサンズ",
+        "popularity": 3,
+        "tmIndex": 74,
+        "indexRank": 8
+      },
+      "evidenceDanger": {
+        "id": "2612061203",
+        "number": 3,
+        "name": "マーゴットサンズ",
+        "popularity": 3,
+        "tmIndex": 74,
+        "indexRank": 8,
+        "marketGap": -4,
+        "qualityScore": 66.6,
+        "foundationScore": 64.86,
+        "conditionScore": 69,
+        "evidenceRoleQuality": 66.6,
+        "dangerStrength": 26,
+        "supports": [
+          {
+            "key": "distance",
+            "label": "今回距離に対応",
+            "severity": 1
+          },
+          {
+            "key": "paceFit",
+            "label": "今回展開が合う",
+            "severity": 1
+          }
+        ],
+        "risks": [
+          {
+            "key": "form",
+            "label": "近走内容が弱い",
+            "severity": 1
+          },
+          {
+            "key": "training",
+            "label": "調教評価が低い",
+            "severity": 1
+          }
+        ],
+        "protections": [
+          {
+            "key": "load",
+            "label": "重い斤量を克服済み",
+            "severity": 1
+          }
+        ],
+        "riskPoints": 2,
+        "protectionPoints": 1,
+        "components": {
+          "opponentQuality": 61,
+          "distanceDirection": 0,
+          "distanceTransition": 0,
+          "distanceCadence": 2,
+          "load": 0,
+          "trackBias": 0,
+          "going": 0,
+          "historicalPace": 0,
+          "currentPaceFit": 1
+        }
+      }
+    }
+  ]
+}
